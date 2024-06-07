@@ -1,19 +1,30 @@
 # ip확인
 ## 1. serial port확인
 
-# Network
+# Network 설정
 ## 1. 인터페이스 설정
 현재 연결되어있는 interface는 Connected에 표시되고
 사용 가능한 interface는 active 에 표시됩니다.
+![image](https://github.com/synrtk/SIR-3000/assets/149472847/99cb1cda-8067-402b-b254-a8a8b3ab0c67)
+
 Active에 표시된 interface를 선택한 후 apply버튼을 눌러 interface를 변경할 수 있습니다.
+![image](https://github.com/synrtk/SIR-3000/assets/149472847/c29dc1de-2afa-4c79-9724-a0da48a11253)
+
 
 ## 2. 고정IP 설정
 Static-IP의 토글버튼을 활성화하고 Interface, address, Gateway를 지정한 후 apply로 변경할 수 있습니다.
 이후 로그아웃되며 지정한 IP로 다시 접속하여야 합니다.
+![image](https://github.com/synrtk/SIR-3000/assets/149472847/d967df5f-874a-4960-b8b6-9a7ca6d0174c)
+
 
 ## 3. Wi-Fi 설정
 와이파이 토글버튼을 활성화하면 연결 가능한 AP목록이 나타납니다.
-AP를 클릭하여 연결할 수 있으며, 연결에 성공하면 Wifi connected에 연결된 AP가, active에 무선랜 interface가 표출됩니다.
+![image](https://github.com/synrtk/SIR-3000/assets/149472847/989912e2-188c-447c-a200-cccfacebfb8f)
+
+리스트에서 AP를 클릭하여 연결할 수 있으며, 연결에 성공하면 Wifi connected에 연결된 AP가, active에 무선랜 interface가 표출됩니다.
+![image](https://github.com/synrtk/SIR-3000/assets/149472847/20cb1663-cf28-4cc9-9761-4c661ef70dab)
+![image](https://github.com/synrtk/SIR-3000/assets/149472847/51232318-995a-4418-9fbf-bd8508a8dc94)
+
 
 새로고침 아이콘을 클릭하면 현재 연결 가능한 AP 목록을 갱신할 수 있습니다.
 AP의 톱니바퀴 아이콘을 클릭하면 해당AP의 저장된 비밀번호를 변경할 수 있습니다.
