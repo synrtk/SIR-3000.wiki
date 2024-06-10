@@ -39,7 +39,7 @@
 
 &emsp;&emsp;연결에 성공하면 active에 무선랜 interface가 표출되고, Wifi connected에 연결된 AP가 표출됩니다.
 
-&emsp;&emsp;![image](https://github.com/synrtk/SIR-3000/assets/149472847/20cb1663-cf28-4cc9-9761-4c661ef70dab)
+&emsp;&emsp;![image](https://github.com/synrtk/SIR-3000/assets/149472847/3fc249d5-72e6-476d-8798-0f48a7a35058)
 
 &emsp;&emsp;![image](https://github.com/synrtk/SIR-3000/assets/149472847/51232318-995a-4418-9fbf-bd8508a8dc94)
 
