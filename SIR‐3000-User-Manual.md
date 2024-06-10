@@ -4,7 +4,7 @@
 
 &emsp;&emsp; ![image](https://github.com/synrtk/SIR-3000/assets/149472847/13b24341-a898-4119-b832-602f72877b6e)
 
-# 1. verify IP and Open setting window
+# 2. verify IP and Open setting window
 
 &emsp;&emsp; In synIP app, you can get IP by 'GetIP' button with selected port and baudrate(default: 115200).<br>&emsp;&emsp; Then, 'Web' button will be able to open setting window
 
@@ -14,7 +14,7 @@
 
 &emsp;&emsp; If you changed the Uart's baudrate in setting window afterwards, you should look up the IP with changed baudrate.
 
-# 2. Login
+# 3. Login
 
 &emsp;&emsp; ![image](https://github.com/synrtk/SIR-3000/assets/149472847/4f49156d-7357-45c6-ba9a-554ee9752d17)
 
@@ -23,7 +23,7 @@
 
 &emsp; After logging in by default ID, you can change the password in User panel
 
-# 3. Network Setting
+# 4. Network Setting
 
 ## &ensp; Select Interface
 
@@ -66,19 +66,19 @@
 
 &emsp;&emsp; Disabling the Wi-Fi toggle button can disable the wireless LAN interface.<br>&emsp;&emsp; After that, UI will be stop and need refresh.
 
-# 4. GNSS setting
+# 5. GNSS setting
 
 &emsp;&emsp; You can select the type of NMEA message you want to send out.
 
 &emsp;&emsp;![image](https://github.com/synrtk/SIR-3000/assets/149472847/181ea71e-5f98-44d4-a1e4-a4ac434c75e4)
 
-# 5. Output
+# 6. Output
 
 &emsp;&emsp; You can set up and select the network to send out the NMEA message.
 
 &emsp;&emsp;![image](https://github.com/synrtk/SIR-3000/assets/149472847/4d400533-3419-48eb-89ff-ceea20cc122c)
 
-# 6. NTRIP
+# 7. NTRIP
 
 &emsp;&emsp; You can set up an NTRIP server to receive RTCM.
 
@@ -87,20 +87,20 @@
 &emsp;&emsp; Mount Point can be connected by first connecting to the NTRIP server and then selecting it from the list.
 
 
-# 7. Update
+# 8. Update
 
 &emsp;&emsp; You can update the firmware of your device.
 
 &emsp;&emsp;![image](https://github.com/synrtk/SIR-3000/assets/149472847/d3f94a7b-c5e1-4f17-90d5-fab863560121)
 
-# 8. User
+# 9. User
 
 &emsp;&emsp; You can change the password.<br>&emsp;&emsp; The password must be no less than 8 digits and no more than 15 digits, including letters, numbers, and special characters.<br>&emsp;&emsp; And can be changed to the initial password.
 
 &emsp;&emsp;![image](https://github.com/synrtk/SIR-3000/assets/149472847/2c9f853b-5578-4d62-900d-51907162e0c5)
 
 
-# 9. logging
+# 10. logging
 
 &emsp;&emsp; You can verify that the NMEA message is being generated well by turning on the toggle button.
 
