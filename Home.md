@@ -10,7 +10,7 @@
 
 &emsp;&emsp; If you changed the Uart's baudrate in setting window afterwards, you should look up the IP with changed baudrate.
 
-# 2. LogIn
+# 2. Login
 &emsp; Default ID/Password: admin/admin
 
 &emsp; After logging in by default ID, you can change the password in User panel
@@ -23,7 +23,7 @@
 
 &emsp;&emsp;![image](https://github.com/synrtk/SIR-3000/assets/149472847/a82b021c-bcc1-4a52-b5e1-e99f9d7692a2)
 
-&emsp;&emsp; After selecting the interface shown in Active, you can change the interface by pressing the apply button.
+&emsp;&emsp; After selecting new interface shown in Active, you can change connected interface by pressing the apply button.
 
 &emsp;&emsp;![image](https://github.com/synrtk/SIR-3000/assets/149472847/53179787-dccf-44c0-b2cd-455abad7da4e)
 
@@ -36,15 +36,15 @@
 &emsp;&emsp;![image](https://github.com/synrtk/SIR-3000/assets/149472847/192fdc2a-4728-4ac9-b436-6477563a8772)
 
 
-## &ensp; Wi-Fi 설정
+## &ensp; Wi-Fi setting
 
-&emsp;&emsp;와이파이 토글버튼을 활성화하면 연결 가능한 AP목록이 나타납니다.
+&emsp;&emsp; When you activate the Wi-Fi toggle button, a list of connectable APs appears.
 
 &emsp;&emsp;![image](https://github.com/synrtk/SIR-3000/assets/149472847/52d28609-56a4-47bc-8d7a-78a941558440)
 
-&emsp;&emsp;리스트에서 AP를 클릭하여 연결할 수 있습니다
+&emsp;&emsp; You can connect by clicking on an AP from the list
 
-&emsp;&emsp;연결에 성공하면 active에 무선랜 interface가 표출되고, Wifi connected에 연결된 AP가 표출됩니다.
+&emsp;&emsp; If the connection is successful, the active tab displays the wireless LAN interface and the Wi-Fi connected tab shows the connected AP 
 
 &emsp;&emsp;![image](https://github.com/synrtk/SIR-3000/assets/149472847/3fc249d5-72e6-476d-8798-0f48a7a35058)
 
