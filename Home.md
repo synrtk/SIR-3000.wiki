@@ -47,6 +47,8 @@
 
 &emsp;&emsp;AP의 톱니바퀴 아이콘을 클릭하면 해당AP의 저장된 비밀번호를 변경할 수 있습니다.
 
+&emsp;&emsp;![image](https://github.com/synrtk/SIR-3000/assets/149472847/15562f6d-cfbd-4ef4-8222-6b5874634bdd)
+
 &emsp;&emsp;와이파이 토글버튼을 비활성화 하면 무선랜 interface를 비활성화할 수 있습니다 
 
 &emsp;&emsp;이후 UI가 정지되며 새로고침이 필요합니다.
