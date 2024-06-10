@@ -57,21 +57,21 @@
 
 &emsp;&emsp;송출하고자 하는 nmea 메세지 형태를 선택하고 apply로 설정할 수 있습니다.
 
-&emsp;&emsp;![image](https://github.com/synrtk/SIR-3000/assets/149472847/1ad0b83e-12c9-4ff0-8146-b8a11f3a99ac)
+&emsp;&emsp;![image](https://github.com/synrtk/SIR-3000/assets/149472847/181ea71e-5f98-44d4-a1e4-a4ac434c75e4)
 
 # 5. Output
 
 &emsp;&emsp;NMEA 메세지를 송출할 통신 방식을 선택하고 설정할 수 있습니다.
 
-&emsp;&emsp;![image](https://github.com/synrtk/SIR-3000/assets/149472847/873eac4b-c650-410f-931e-2674b5f6c660)
+&emsp;&emsp;![image](https://github.com/synrtk/SIR-3000/assets/149472847/4d400533-3419-48eb-89ff-ceea20cc122c)
 
 # 6. NTRIP
 
 &emsp;&emsp;보정정보를 받기 위한 NTRIP server를 설정할 수 있습니다.
 
-&emsp;&emsp;![image](https://github.com/synrtk/SIR-3000/assets/149472847/c3f9afb6-094f-4ec8-a8b3-a399369349e0)
+&emsp;&emsp;![image](https://github.com/synrtk/SIR-3000/assets/149472847/759a8baa-76d4-48c7-990f-989d177bbea2)
 
-&emsp;&emsp;![image](https://github.com/synrtk/SIR-3000/assets/149472847/75c4629c-8579-40bc-b242-bc3ac337441a)
+&emsp;&emsp; Mount Point는 NTRIP서버에 먼저 연결한 이후 목록에서 선택하여 연결할 수 있습니다.
 
 
 # 7. Update
