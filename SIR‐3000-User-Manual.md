@@ -1,5 +1,6 @@
 # 1. Install SynIP
-&emsp;&emsp; installer: 
+
+&emsp;&emsp; Install SynIP by installer
 
 &emsp;&emsp; ![image](https://github.com/synrtk/SIR-3000/assets/149472847/13b24341-a898-4119-b832-602f72877b6e)
 
