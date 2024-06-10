@@ -37,11 +37,14 @@
 
 ## &ensp; Using static-IP
 
-&emsp;&emsp; You can use the Static-IP, by turning on the toggle button, specifying Interface, address, Gateway<br>&emsp;&emsp; and pushing the apply button.
+&emsp;&emsp; You can use the Static-IP, by turning on the toggle button, specifying Interface, address, Gateway
+
+&emsp;&emsp; and pushing the apply button.
+
+&emsp;&emsp;![image](https://github.com/synrtk/SIR-3000/assets/149472847/192fdc2a-4728-4ac9-b436-6477563a8772)
 
 &emsp;&emsp; After that, It's going to be log out. You should re-login by new IP.
 
-&emsp;&emsp;![image](https://github.com/synrtk/SIR-3000/assets/149472847/192fdc2a-4728-4ac9-b436-6477563a8772)
 
 
 ## &ensp; Wi-Fi setting
