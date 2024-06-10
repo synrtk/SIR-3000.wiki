@@ -45,8 +45,6 @@
 
 &emsp;&emsp; After that, It's going to be log out. You should re-login by new IP.
 
-
-
 ## &ensp; Wi-Fi setting
 
 &emsp;&emsp; When you activate the Wi-Fi toggle button, a list of connectable APs appears.
@@ -67,6 +65,9 @@
 
 
 &emsp;&emsp; Gear Icon can change the saved password of the AP
+
+&emsp;&emsp; ![image](https://github.com/synrtk/SIR-3000/assets/149472847/ad58cb07-abb1-494e-8fde-ad7d2698e213)
+
 
 &emsp;&emsp;![image](https://github.com/synrtk/SIR-3000/assets/149472847/15562f6d-cfbd-4ef4-8222-6b5874634bdd)
 
