@@ -88,7 +88,7 @@
 
 &emsp;&emsp;초기 비밀번호로는 변경 가능합니다.
 
-&emsp;&emsp;![image](https://github.com/synrtk/SIR-3000/assets/149472847/448fad00-d577-4b19-b0ee-f18278e3b93a)
+&emsp;&emsp;![image](https://github.com/synrtk/SIR-3000/assets/149472847/2c9f853b-5578-4d62-900d-51907162e0c5)
 
 
 # 9. logging
