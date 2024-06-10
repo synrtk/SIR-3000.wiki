@@ -1,23 +1,31 @@
-# ip확인
-## 1. serial port확인
+# 1. ip확인 및 setting UI 접속
+## &ensp; serial port확인
+## &ensp; web 접속
 
-# Network 설정
-## 1. 인터페이스 설정
-현재 연결되어있는 interface는 Connected에 표시되고
-사용 가능한 interface는 active 에 표시됩니다.
-![image](https://github.com/synrtk/SIR-3000/assets/149472847/99cb1cda-8067-402b-b254-a8a8b3ab0c67)
+# 2. 로그인
+&emsp; 초기 계정/비밀번호: admin/admin
 
-Active에 표시된 interface를 선택한 후 apply버튼을 눌러 interface를 변경할 수 있습니다.
-![image](https://github.com/synrtk/SIR-3000/assets/149472847/c29dc1de-2afa-4c79-9724-a0da48a11253)
+&emsp; 이후 User panel에서 비밀번호를 변경하여 사용할 수 있습니다.
+
+# 3. Network 설정
+
+## &ensp; 인터페이스 설정
+
+&emsp;현재 연결되어있는 interface는 Connected에 표시되고 사용 가능한 interface는 active 에 표시됩니다.
+
+&emsp;![image](https://github.com/synrtk/SIR-3000/assets/149472847/99cb1cda-8067-402b-b254-a8a8b3ab0c67)
+
+&emsp;Active에 표시된 interface를 선택한 후 apply버튼을 눌러 interface를 변경할 수 있습니다.
+&emsp;![image](https://github.com/synrtk/SIR-3000/assets/149472847/c29dc1de-2afa-4c79-9724-a0da48a11253)
 
 
-## 2. 고정IP 설정
-Static-IP의 토글버튼을 활성화하고 Interface, address, Gateway를 지정한 후 apply로 변경할 수 있습니다.
-이후 로그아웃되며 지정한 IP로 다시 접속하여야 합니다.
-![image](https://github.com/synrtk/SIR-3000/assets/149472847/d967df5f-874a-4960-b8b6-9a7ca6d0174c)
+## &ensp; 고정IP 설정
+&emsp;Static-IP의 토글버튼을 활성화하고 Interface, address, Gateway를 지정한 후 apply로 변경할 수 있습니다.
+&emsp;이후 로그아웃되며 지정한 IP로 다시 접속하여야 합니다.
+&emsp;![image](https://github.com/synrtk/SIR-3000/assets/149472847/d967df5f-874a-4960-b8b6-9a7ca6d0174c)
 
 
-## 3. Wi-Fi 설정
+## &ensp; Wi-Fi 설정
 와이파이 토글버튼을 활성화하면 연결 가능한 AP목록이 나타납니다.
 ![image](https://github.com/synrtk/SIR-3000/assets/149472847/989912e2-188c-447c-a200-cccfacebfb8f)
 
@@ -30,31 +38,37 @@ AP의 톱니바퀴 아이콘을 클릭하면 해당AP의 저장된 비밀번호�
 
 와이파이 토글버튼을 비활성화 하면 무선랜 interface를 비활성화할 수 있습니다 이후 UI가 정지되며 새로고침이 필요합니다.
 
-# GNSS
+# 4. GNSS
 송출하고자 하는 nmea 메세지 형태를 선택하고 apply로 설정할 수 있습니다.
 ![image](https://github.com/synrtk/SIR-3000/assets/149472847/1ad0b83e-12c9-4ff0-8146-b8a11f3a99ac)
 
-# Output
+# 5. Output
 NMEA 메세지를 송출할 통신 방식을 선택하고 설정할 수 있습니다.
 ![image](https://github.com/synrtk/SIR-3000/assets/149472847/873eac4b-c650-410f-931e-2674b5f6c660)
 
-# NTRIP
+# 6. NTRIP
 보정정보를 받기 위한 NTRIP server를 설정할 수 있습니다.
 ![image](https://github.com/synrtk/SIR-3000/assets/149472847/c3f9afb6-094f-4ec8-a8b3-a399369349e0)
 ![image](https://github.com/synrtk/SIR-3000/assets/149472847/75c4629c-8579-40bc-b242-bc3ac337441a)
 
 
-# Update
+# 7. Update
 sir3000의 펌웨어를 업데이트 할 수 있습니다.
 ![image](https://github.com/synrtk/SIR-3000/assets/149472847/7eed0c1f-6cdb-445c-96cf-a2b8ffd22f59)
 
-# User
+# 8. User
 비밀번호를 변경할 수 있습니다.
 비밀번호는 문자, 숫자, 특수문자를 포함한 8자리 이상 15자리 미만이어야하며
 초기 비밀번호로는 변경 가능합니다.
 ![image](https://github.com/synrtk/SIR-3000/assets/149472847/448fad00-d577-4b19-b0ee-f18278e3b93a)
 
 
-# logging
+# 9. logging
 토글버튼을 활성화 하여 NMEA 메세지가 잘 생성되고 있는지 확인할 수 있습니다. 
 ![image](https://github.com/synrtk/SIR-3000/assets/149472847/ce8c7bc0-a1a4-4578-9f3c-21100c326244)
+
+***
+
+***
+
+***
