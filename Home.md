@@ -1,6 +1,8 @@
 # 1. verify IP and Open setting window
 
-&emsp;&emsp; In synIP app, get IP by 'GetIP' button with selected port and baudrate(default: 115200) then, open setting window by 'Web' button.
+&emsp;&emsp; In synIP app, you can get IP by 'GetIP' button with selected port and baudrate(default: 115200). 
+
+&emsp;&emsp; Then, 'Web' button will be able to open setting window
 
 &emsp;&emsp;![image](https://github.com/synrtk/SIR-3000/assets/149472847/2ef09bb0-9194-4e95-ace5-064b54e17a7f)
 
