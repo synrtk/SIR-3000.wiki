@@ -78,7 +78,7 @@
 
 &emsp;&emsp;sir3000의 펌웨어를 업데이트 할 수 있습니다.
 
-&emsp;&emsp;![image](https://github.com/synrtk/SIR-3000/assets/149472847/7eed0c1f-6cdb-445c-96cf-a2b8ffd22f59)
+&emsp;&emsp;![image](https://github.com/synrtk/SIR-3000/assets/149472847/d3f94a7b-c5e1-4f17-90d5-fab863560121)
 
 # 8. User
 
