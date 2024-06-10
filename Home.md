@@ -17,7 +17,7 @@
 
 &emsp;&emsp;Active에 표시된 interface를 선택한 후 apply버튼을 눌러 interface를 변경할 수 있습니다.
 
-&emsp;&emsp;![image](https://github.com/synrtk/SIR-3000/assets/149472847/c29dc1de-2afa-4c79-9724-a0da48a11253)
+&emsp;&emsp;![image](https://github.com/synrtk/SIR-3000/assets/149472847/53179787-dccf-44c0-b2cd-455abad7da4e)
 
 
 ## &ensp; 고정IP 설정
