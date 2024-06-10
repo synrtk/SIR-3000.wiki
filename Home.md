@@ -29,7 +29,7 @@
 
 ## &ensp; Using static-IP
 
-&emsp;&emsp; You can use the Static-IP, by turning on the toggle button, specifying Interface, address, Gateway, and pushing the apply button.
+&emsp;&emsp; You can use the Static-IP, by turning on the toggle button, specifying Interface, address, Gateway<br>&emsp;&emsp; and pushing the apply button.
 
 &emsp;&emsp; After that, It's going to be log out. You should re-login by new IP.
 
