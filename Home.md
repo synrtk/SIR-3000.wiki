@@ -11,12 +11,13 @@
 
 ## &ensp; 인터페이스 설정
 
-&emsp;현재 연결되어있는 interface는 Connected에 표시되고 사용 가능한 interface는 active 에 표시됩니다.
+&emsp;&emsp;현재 연결되어있는 interface는 Connected에 표시되고 사용 가능한 interface는 active 에 표시됩니다.
 
-&emsp;![image](https://github.com/synrtk/SIR-3000/assets/149472847/99cb1cda-8067-402b-b254-a8a8b3ab0c67)
+&emsp;&emsp;![image](https://github.com/synrtk/SIR-3000/assets/149472847/99cb1cda-8067-402b-b254-a8a8b3ab0c67)
 
-&emsp;Active에 표시된 interface를 선택한 후 apply버튼을 눌러 interface를 변경할 수 있습니다.
-&emsp;![image](https://github.com/synrtk/SIR-3000/assets/149472847/c29dc1de-2afa-4c79-9724-a0da48a11253)
+&emsp;&emsp;Active에 표시된 interface를 선택한 후 apply버튼을 눌러 interface를 변경할 수 있습니다.
+
+&emsp;&emsp;![image](https://github.com/synrtk/SIR-3000/assets/149472847/c29dc1de-2afa-4c79-9724-a0da48a11253)
 
 
 ## &ensp; 고정IP 설정
