@@ -54,7 +54,7 @@
 
 &emsp;&emsp;![image](https://github.com/synrtk/SIR-3000/assets/149472847/15562f6d-cfbd-4ef4-8222-6b5874634bdd)
 
-&emsp;&emsp; Disabling the Wi-Fi toggle button can disable the wireless LAN interface.<br>After that, UI will be stop and need refresh.
+&emsp;&emsp; Disabling the Wi-Fi toggle button can disable the wireless LAN interface.<br>&emsp;&emsp; After that, UI will be stop and need refresh.
 
 # 4. GNSS setting
 
