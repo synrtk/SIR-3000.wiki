@@ -85,7 +85,7 @@
 
 # 8. User
 
-&emsp;&emsp; You can change the password.<br>The password must be no less than 8 digits and no more than 15 digits, including letters, numbers, and special characters.<br> And can be changed to the initial password.
+&emsp;&emsp; You can change the password.<br>&emsp;&emsp; The password must be no less than 8 digits and no more than 15 digits, including letters, numbers, and special characters.<br>&emsp;&emsp; And can be changed to the initial password.
 
 &emsp;&emsp;![image](https://github.com/synrtk/SIR-3000/assets/149472847/2c9f853b-5578-4d62-900d-51907162e0c5)
 
