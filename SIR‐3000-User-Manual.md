@@ -9,6 +9,10 @@
 &emsp;&emsp; If you changed the Uart's baudrate in setting window afterwards, you should look up the IP with changed baudrate.
 
 # 2. Login
+
+&emsp;&emsp; ![image](https://github.com/synrtk/SIR-3000/assets/149472847/4f49156d-7357-45c6-ba9a-554ee9752d17)
+
+
 &emsp; Default ID/Password: admin/admin
 
 &emsp; After logging in by default ID, you can change the password in User panel
