@@ -10,7 +10,7 @@
 
 &emsp;&emsp;![image](https://github.com/synrtk/SIR-3000/assets/149472847/2ef09bb0-9194-4e95-ace5-064b54e17a7f)
 
-&emsp;&emsp;![image](https://github.com/synrtk/SIR-3000/assets/149472847/ba5569a7-3f79-45b8-814c-360e5979b847)
+&emsp;&emsp;![image](https://github.com/synrtk/SIR-3000/assets/149472847/70b63480-52df-44f9-9dce-86504f9aefa3)
 
 &emsp;&emsp; If you changed the Uart's baudrate in setting window afterwards, you should look up the IP with changed baudrate.
 
