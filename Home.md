@@ -1,6 +1,6 @@
 # 1. ip확인 및 setting 창 접속
 
-&emsp;&emsp;synIP앱에서 port와 baudrate(default: 115200)를 입력하여 IP를 확인하고 web버튼을 눌러 접속합니다.
+&emsp;&emsp;synIP앱에서 port와 baudrate(default: 115200)를 지정하고 GetIP를 눌러 IP를 확인하고 web버튼을 눌러 접속합니다.
 
 &emsp;&emsp;![image](https://github.com/synrtk/SIR-3000/assets/149472847/2ef09bb0-9194-4e95-ace5-064b54e17a7f)
 
