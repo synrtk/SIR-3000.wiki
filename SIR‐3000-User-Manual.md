@@ -57,7 +57,7 @@
 
 &emsp;&emsp; If the connection is successful,<br> &emsp;&emsp; the active tab displays the wireless LAN interface and the Wi-Fi connected tab shows the connected AP 
 
-&emsp;&emsp;![image](https://github.com/synrtk/SIR-3000/assets/149472847/3fc249d5-72e6-476d-8798-0f48a7a35058)
+&emsp;&emsp;![image](https://github.com/synrtk/SIR-3000/assets/149472847/021ebb46-65bf-43fc-bba0-cfb0310d43e1)
 
 &emsp;&emsp;![image](https://github.com/synrtk/SIR-3000/assets/149472847/f3f26ba8-f125-43d1-961d-7de1c0c349d2)
 
