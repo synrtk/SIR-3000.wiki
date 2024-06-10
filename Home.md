@@ -1,36 +1,35 @@
-# 1. ip확인 및 setting 창 접속
+# 1. verify IP and Open setting window
 
-&emsp;&emsp;synIP앱에서 port와 baudrate(default: 115200)를 지정하고 GetIP를 눌러 IP를 확인하고 web버튼을 눌러 접속합니다.
+&emsp;&emsp; IN synIP app, get IP by 'GetIP' button with selected port and baudrate(default: 115200) then, open setting window by 'Web' button.
 
 &emsp;&emsp;![image](https://github.com/synrtk/SIR-3000/assets/149472847/2ef09bb0-9194-4e95-ace5-064b54e17a7f)
 
 &emsp;&emsp;![image](https://github.com/synrtk/SIR-3000/assets/149472847/ba5569a7-3f79-45b8-814c-360e5979b847)
 
-&emsp;&emsp;만일 이후 setting에서 Uart의 baudrate를 변경하였다면 해당 baudrate로 IP를 조회해야 합니다.
+&emsp;&emsp; If you changed the Uart's baudrate in setting window afterwards, you should look up the IP with that baudrate.
 
-# 2. 로그인
-&emsp; 초기 계정/비밀번호: admin/admin
+# 2. LogIn
+&emsp; Default ID/Password: admin/admin
 
-&emsp; 이후 User panel에서 비밀번호를 변경하여 사용할 수 있습니다.
+&emsp; After logging in by default ID, you can change the password in User panel
 
-# 3. Network 설정
+# 3. Network Setting
 
-## &ensp; 인터페이스 설정
+## &ensp; Select Interface
 
-&emsp;&emsp;현재 연결되어있는 interface는 Connected에 표시되고 사용 가능한 interface는 active 에 표시됩니다.
+&emsp;&emsp; The currently connected interface is displayed on the Connected tab and the available interface is displayed on the active tab.
 
 &emsp;&emsp;![image](https://github.com/synrtk/SIR-3000/assets/149472847/a82b021c-bcc1-4a52-b5e1-e99f9d7692a2)
 
-&emsp;&emsp;Active에 표시된 interface를 선택한 후 apply버튼을 눌러 interface를 변경할 수 있습니다.
+&emsp;&emsp; After selecting the interface shown in Active, you can change the interface by pressing the apply button.
 
 &emsp;&emsp;![image](https://github.com/synrtk/SIR-3000/assets/149472847/53179787-dccf-44c0-b2cd-455abad7da4e)
 
+## &ensp; Using static-IP
 
-## &ensp; 고정IP 설정
+&emsp;&emsp; You can use the Static-IP, by turning on the toggle button, specifying Interface, address, Gateway, and pushing the apply button.
 
-&emsp;&emsp;Static-IP의 토글버튼을 활성화하고 Interface, address, Gateway를 지정한 후 apply로 변경할 수 있습니다.
-
-&emsp;&emsp;이후 로그아웃되며 지정한 IP로 다시 접속하여야 합니다.
+&emsp;&emsp; After that, It's going to be log out. You should re-login by new IP.
 
 &emsp;&emsp;![image](https://github.com/synrtk/SIR-3000/assets/149472847/192fdc2a-4728-4ac9-b436-6477563a8772)
 
