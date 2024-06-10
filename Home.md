@@ -26,7 +26,7 @@
 
 &emsp;&emsp;이후 로그아웃되며 지정한 IP로 다시 접속하여야 합니다.
 
-&emsp;&emsp;![image](https://github.com/synrtk/SIR-3000/assets/149472847/d967df5f-874a-4960-b8b6-9a7ca6d0174c)
+&emsp;&emsp;![image](https://github.com/synrtk/SIR-3000/assets/149472847/192fdc2a-4728-4ac9-b436-6477563a8772)
 
 
 ## &ensp; Wi-Fi 설정
