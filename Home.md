@@ -35,7 +35,9 @@
 
 &emsp;&emsp;![image](https://github.com/synrtk/SIR-3000/assets/149472847/989912e2-188c-447c-a200-cccfacebfb8f)
 
-&emsp;&emsp;리스트에서 AP를 클릭하여 연결할 수 있으며, 연결에 성공하면 Wifi connected에 연결된 AP가, active에 무선랜 interface가 표출됩니다.
+&emsp;&emsp;리스트에서 AP를 클릭하여 연결할 수 있습니다
+
+&emsp;&emsp;연결에 성공하면 Wifi connected에 연결된 AP가, active에 무선랜 interface가 표출됩니다.
 
 &emsp;&emsp;![image](https://github.com/synrtk/SIR-3000/assets/149472847/20cb1663-cf28-4cc9-9761-4c661ef70dab)
 
