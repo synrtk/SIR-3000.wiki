@@ -98,7 +98,7 @@
 
 &emsp;&emsp; You can update the firmware of your device.
 
-&emsp;&emsp;![image](https://github.com/synrtk/SIR-3000/assets/149472847/d3f94a7b-c5e1-4f17-90d5-fab863560121)
+&emsp;&emsp;![image](https://github.com/synrtk/SIR-3000/assets/149472847/d0e68169-c62d-4d67-bfcd-cad06170c31a)
 
 # 9. User
 
