@@ -3,10 +3,9 @@
 
 &emsp;&emsp;synIP앱을 사용하여 IP를 확인합니다.(초기 baudrate: 115200)
 
-&emsp;&emsp;만일 이후 setting에서 Uart의 baudrate를 변경하였다면 해당 baudrate로 IP를 조회해야 합니다.
-
 &emsp;&emsp;![image](https://github.com/synrtk/SIR-3000/assets/149472847/2ef09bb0-9194-4e95-ace5-064b54e17a7f)
 
+&emsp;&emsp;만일 이후 setting에서 Uart의 baudrate를 변경하였다면 해당 baudrate로 IP를 조회해야 합니다.
 
 ## &ensp; web 접속
 
