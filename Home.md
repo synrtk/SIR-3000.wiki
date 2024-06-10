@@ -19,7 +19,7 @@
 
 ## &ensp; Select Interface
 
-&emsp;&emsp; The currently connected interface is displayed on the Connected tab and the available interface is displayed on the active tab.
+&emsp;&emsp; The currently connected interface is displayed on the Connected tab<br>&emsp;&emsp; and the available interface is displayed on the active tab.
 
 &emsp;&emsp;![image](https://github.com/synrtk/SIR-3000/assets/149472847/a82b021c-bcc1-4a52-b5e1-e99f9d7692a2)
 
