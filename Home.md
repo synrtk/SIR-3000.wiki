@@ -41,7 +41,7 @@
 
 &emsp;&emsp;![image](https://github.com/synrtk/SIR-3000/assets/149472847/3fc249d5-72e6-476d-8798-0f48a7a35058)
 
-&emsp;&emsp;![image](https://github.com/synrtk/SIR-3000/assets/149472847/51232318-995a-4418-9fbf-bd8508a8dc94)
+&emsp;&emsp;![image](https://github.com/synrtk/SIR-3000/assets/149472847/f3f26ba8-f125-43d1-961d-7de1c0c349d2)
 
 &emsp;&emsp;새로고침 아이콘을 클릭하면 현재 연결 가능한 AP 목록을 갱신할 수 있습니다.
 
