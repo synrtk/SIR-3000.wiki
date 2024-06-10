@@ -13,7 +13,7 @@
 
 &emsp;&emsp;현재 연결되어있는 interface는 Connected에 표시되고 사용 가능한 interface는 active 에 표시됩니다.
 
-&emsp;&emsp;![image](https://github.com/synrtk/SIR-3000/assets/149472847/99cb1cda-8067-402b-b254-a8a8b3ab0c67)
+&emsp;&emsp;![image](https://github.com/synrtk/SIR-3000/assets/149472847/a82b021c-bcc1-4a52-b5e1-e99f9d7692a2)
 
 &emsp;&emsp;Active에 표시된 interface를 선택한 후 apply버튼을 눌러 interface를 변경할 수 있습니다.
 
