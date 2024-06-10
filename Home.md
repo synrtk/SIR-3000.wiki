@@ -44,7 +44,7 @@
 
 &emsp;&emsp; You can connect by clicking on an AP from the list
 
-&emsp;&emsp; If the connection is successful, the active tab displays the wireless LAN interface and the Wi-Fi connected tab shows the connected AP 
+&emsp;&emsp; If the connection is successful,   the active tab displays the wireless LAN interface and the Wi-Fi connected tab shows the connected AP 
 
 &emsp;&emsp;![image](https://github.com/synrtk/SIR-3000/assets/149472847/3fc249d5-72e6-476d-8798-0f48a7a35058)
 
