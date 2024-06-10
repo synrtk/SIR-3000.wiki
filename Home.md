@@ -8,7 +8,7 @@
 
 &emsp;&emsp;![image](https://github.com/synrtk/SIR-3000/assets/149472847/ba5569a7-3f79-45b8-814c-360e5979b847)
 
-&emsp;&emsp; If you changed the Uart's baudrate in setting window afterwards, you should look up the IP with that baudrate.
+&emsp;&emsp; If you changed the Uart's baudrate in setting window afterwards, you should look up the IP with changed baudrate.
 
 # 2. LogIn
 &emsp; Default ID/Password: admin/admin
