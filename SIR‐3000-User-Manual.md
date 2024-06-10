@@ -63,6 +63,9 @@
 
 &emsp;&emsp; Refresh Icon can renew the connectable APs
 
+&emsp;&emsp; ![image](https://github.com/synrtk/SIR-3000/assets/149472847/cfde342c-50a5-4811-bfc2-e2ae5df8da62)
+
+
 &emsp;&emsp; Gear Icon can change the saved password of the AP
 
 &emsp;&emsp;![image](https://github.com/synrtk/SIR-3000/assets/149472847/15562f6d-cfbd-4ef4-8222-6b5874634bdd)
