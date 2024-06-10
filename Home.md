@@ -92,6 +92,6 @@
 
 # 9. logging
 
-&emsp;&emsp;토글버튼을 활성화 하여 NMEA 메세지가 잘 생성되고 있는지 확인할 수 있습니다. 
+&emsp;&emsp; You can verify that the NMEA message is being generated well by turning on the toggle button.
 
 &emsp;&emsp;![image](https://github.com/synrtk/SIR-3000/assets/149472847/f4717fed-5ad0-42b9-b67f-b706a62b5b55)
