@@ -33,7 +33,7 @@
 
 &emsp;&emsp;와이파이 토글버튼을 활성화하면 연결 가능한 AP목록이 나타납니다.
 
-&emsp;&emsp;![image](https://github.com/synrtk/SIR-3000/assets/149472847/989912e2-188c-447c-a200-cccfacebfb8f)
+&emsp;&emsp;![image](https://github.com/synrtk/SIR-3000/assets/149472847/52d28609-56a4-47bc-8d7a-78a941558440)
 
 &emsp;&emsp;리스트에서 AP를 클릭하여 연결할 수 있습니다
 
