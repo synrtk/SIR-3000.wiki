@@ -59,7 +59,7 @@
 
 &emsp;&emsp;![image](https://github.com/synrtk/SIR-3000/assets/149472847/021ebb46-65bf-43fc-bba0-cfb0310d43e1)
 
-&emsp;&emsp;![image](https://github.com/synrtk/SIR-3000/assets/149472847/f3f26ba8-f125-43d1-961d-7de1c0c349d2)
+&emsp;&emsp;![image](https://github.com/synrtk/SIR-3000/assets/149472847/033f74a6-b974-4baa-a98a-995fded87e20)
 
 &emsp;&emsp; Refresh Icon can renew the connectable APs
 
