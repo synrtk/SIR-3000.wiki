@@ -52,9 +52,10 @@
 > |Network|nerwork connection status||
 
 ## 3. Setting panel
-&emsp;&emsp;![image](https://github.com/synrtk/SIR-3000/assets/149472847/063ccffc-a8e5-4827-a07c-49845325f71c)
+&emsp;&emsp; <img src="https://github.com/synrtk/SIR-3000/assets/149472847/063ccffc-a8e5-4827-a07c-49845325f71c" width="650" height="400" />
 
 ### 1. Network
+&emsp;&emsp; <img src="https://github.com/synrtk/SIR-3000/assets/149472847/eef3e933-1fab-42e4-b143-70ca057a573c" width="650" height="400" />
 
 #### &emsp; Select Interface
 
@@ -102,6 +103,8 @@
 
 ### 2. GNSS
 
+&emsp;&emsp; <img src="https://github.com/synrtk/SIR-3000/assets/149472847/666a8dab-1e70-4753-8b57-047d44aff3ec" width="650" height="400" />
+
 &emsp;&emsp; You can select the type of NMEA message you want to send out.
 
 &emsp;&emsp;![image](https://github.com/synrtk/SIR-3000/assets/149472847/181ea71e-5f98-44d4-a1e4-a4ac434c75e4)
@@ -110,6 +113,8 @@
 
 ### 3. Output
 
+&emsp;&emsp; <img src="https://github.com/synrtk/SIR-3000/assets/149472847/f0a1252d-5114-42f9-9af9-df0d0b8d30b7" width="650" height="400" />
+
 &emsp;&emsp; You can set up and select the network to send out the NMEA message.
 
 &emsp;&emsp;![image](https://github.com/synrtk/SIR-3000/assets/149472847/4d400533-3419-48eb-89ff-ceea20cc122c)
@@ -117,6 +122,8 @@
 ---
 
 ### 4. NTRIP
+
+&emsp;&emsp; <img src="https://github.com/synrtk/SIR-3000/assets/149472847/534ab746-0ee5-4d08-8f8d-a5293495fad6" width="650" height="400" />
 
 &emsp;&emsp; You can set up an NTRIP server to receive RTCM.
 
@@ -128,6 +135,8 @@
 
 ### 5. Update
 
+&emsp;&emsp; <img src="https://github.com/synrtk/SIR-3000/assets/149472847/71c69699-fb33-4cb2-81bf-9875d471aa76" width="650" height="400" />
+
 &emsp;&emsp; You can update the firmware of your device.
 
 &emsp;&emsp;![image](https://github.com/synrtk/SIR-3000/assets/149472847/d0e68169-c62d-4d67-bfcd-cad06170c31a)
@@ -135,6 +144,8 @@
 ---
 
 ### 6. logging
+
+&emsp;&emsp; <img src="https://github.com/synrtk/SIR-3000/assets/149472847/1ce9f8ef-3fb4-40b0-a5fb-1e074ff50d46" width="650" height="400" />
 
 &emsp;&emsp; You can verify that the NMEA message is being generated well by turning on the toggle button.
 
@@ -144,7 +155,8 @@
 
 ### 7. User
 
+&emsp;&emsp; <img src="https://github.com/synrtk/SIR-3000/assets/149472847/acf2c983-3620-49cd-9ccb-9cbc468603bf" width="650" height="400" />
+
 &emsp;&emsp; You can change the password.<br>&emsp;&emsp; The password must be no less than 8 digits and no more than 15 digits, including letters, numbers, and special characters.<br>&emsp;&emsp; And can be changed to the initial password.
 
 &emsp;&emsp;![image](https://github.com/synrtk/SIR-3000/assets/149472847/2c9f853b-5578-4d62-900d-51907162e0c5)
-
