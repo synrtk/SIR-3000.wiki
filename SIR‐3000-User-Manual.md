@@ -42,7 +42,7 @@
 
 &emsp;&emsp; ![image](https://github.com/synrtk/SIR-3000/assets/149472847/31a16eff-8d59-46ad-a065-cfca490a819e)
 
-### > GNSS Fix: 
+> GNSS Fix: 
 |mode|description|
 |-|-|
 
