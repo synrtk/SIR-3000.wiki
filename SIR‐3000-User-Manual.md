@@ -55,7 +55,7 @@
 
 ### 1. Network
 
-#### Select Interface
+#### &emsp; Select Interface
 
 &emsp;&emsp; The currently connected interface is displayed on the Connected tab<br>&emsp;&emsp; and the available interface is displayed on the active tab.
 
@@ -65,7 +65,7 @@
 
 &emsp;&emsp;![image](https://github.com/synrtk/SIR-3000/assets/149472847/53179787-dccf-44c0-b2cd-455abad7da4e)
 
-#### Using static-IP
+#### &emsp; Using static-IP
 
 &emsp;&emsp; You can use the Static-IP, by turning on the toggle button, specifying Interface, address, Gateway
 
@@ -75,7 +75,7 @@
 
 &emsp;&emsp; After that, It's going to be log out. You should re-login by new IP.
 
-#### Wi-Fi setting
+#### &emsp; Wi-Fi setting
 
 &emsp;&emsp; When you activate the Wi-Fi toggle button, a list of connectable APs appears.
 
