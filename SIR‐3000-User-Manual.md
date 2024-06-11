@@ -36,18 +36,20 @@
 
 &emsp; Default ID/Password: admin/admin
 
+&emsp; After logging in by default ID, you can change the password in User panel
+
 ## &emsp;2. Status panel
 
 &emsp;&emsp; ![image](https://github.com/synrtk/SIR-3000/assets/149472847/31a16eff-8d59-46ad-a065-cfca490a819e)
 
-
-&emsp; 
+### GNSS Fix: 
+|mode|description|
+|-|-|
 
 &emsp;&emsp; ![image](https://github.com/synrtk/SIR-3000/assets/149472847/4f49156d-7357-45c6-ba9a-554ee9752d17)
 
 
 
-&emsp; After logging in by default ID, you can change the password in User panel
 
 # 4. Network Setting
 
