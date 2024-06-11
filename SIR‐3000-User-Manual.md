@@ -44,7 +44,7 @@
 
 &emsp;&emsp; > Status description
 
-&emsp;&emsp; |information|description|values|
+|information|description|values|
 |-|-|-|
 |GNSS Fix|fix status of base and rover|no fix<br>3D-fix<br>DGNSS<br>2D-fix<br>RTK-fix<br>RTK-float<br>|
 |Position|Location information in LLA(H)||
