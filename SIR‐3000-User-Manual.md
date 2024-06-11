@@ -103,17 +103,23 @@
 
 &emsp;&emsp; Disabling the Wi-Fi toggle button can disable the wireless LAN interface.<br>&emsp;&emsp; After that, UI will be stop and need refresh.
 
+---
+
 ### 2. GNSS
 
 &emsp;&emsp; You can select the type of NMEA message you want to send out.
 
 &emsp;&emsp;![image](https://github.com/synrtk/SIR-3000/assets/149472847/181ea71e-5f98-44d4-a1e4-a4ac434c75e4)
 
+---
+
 ### 3. Output
 
 &emsp;&emsp; You can set up and select the network to send out the NMEA message.
 
 &emsp;&emsp;![image](https://github.com/synrtk/SIR-3000/assets/149472847/4d400533-3419-48eb-89ff-ceea20cc122c)
+
+---
 
 ### 4. NTRIP
 
@@ -123,6 +129,7 @@
 
 &emsp;&emsp; Mount Point can be connected by first connecting to the NTRIP server and then selecting it from the list.
 
+---
 
 ### 5. Update
 
@@ -130,11 +137,15 @@
 
 &emsp;&emsp;![image](https://github.com/synrtk/SIR-3000/assets/149472847/d0e68169-c62d-4d67-bfcd-cad06170c31a)
 
+---
+
 ### 6. logging
 
 &emsp;&emsp; You can verify that the NMEA message is being generated well by turning on the toggle button.
 
 &emsp;&emsp;![image](https://github.com/synrtk/SIR-3000/assets/149472847/f4717fed-5ad0-42b9-b67f-b706a62b5b55)
+
+---
 
 ### 7. User
 
