@@ -9,9 +9,13 @@
 &emsp;&emsp; All installation steps must be allowed without any changes.
 
 &emsp;&emsp; ![image](https://github.com/synrtk/SIR-3000/assets/149472847/f5bfcbfb-97ef-4bee-bfad-78972dfe6a95)
+
 &emsp;&emsp; ![image](https://github.com/synrtk/SIR-3000/assets/149472847/0a0c9f8a-c4f7-43cd-b583-ed05104e07e6)
+
 &emsp;&emsp; ![image](https://github.com/synrtk/SIR-3000/assets/149472847/5458426e-4dbb-4159-8578-3816c1f1764f)
+
 &emsp;&emsp; ![image](https://github.com/synrtk/SIR-3000/assets/149472847/bb9031e5-283b-47f8-a3b0-11fc234d4fe0)
+
 &emsp;&emsp; ![image](https://github.com/synrtk/SIR-3000/assets/149472847/21e6e193-129f-451c-af50-3d14abaa7173)
 
 &emsp;&emsp; ![image](https://github.com/synrtk/SIR-3000/assets/149472847/13b24341-a898-4119-b832-602f72877b6e)
