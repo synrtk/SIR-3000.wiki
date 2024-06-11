@@ -30,14 +30,22 @@
 
 # Ch2. Use SiR-3000 setting web
 
-![image](https://github.com/synrtk/SIR-3000/assets/149472847/abe0abd0-8d56-4820-913e-4c55fd0996ca)
+## &emsp;1. login
+
+&emsp;&emsp; ![image](https://github.com/synrtk/SIR-3000/assets/149472847/abe0abd0-8d56-4820-913e-4c55fd0996ca)
+
+&emsp; Default ID/Password: admin/admin
+
+## &emsp;2. Status panel
+
+&emsp;&emsp; ![image](https://github.com/synrtk/SIR-3000/assets/149472847/31a16eff-8d59-46ad-a065-cfca490a819e)
 
 
-
+&emsp; 
 
 &emsp;&emsp; ![image](https://github.com/synrtk/SIR-3000/assets/149472847/4f49156d-7357-45c6-ba9a-554ee9752d17)
 
-&emsp; Default ID/Password: admin/admin
+
 
 &emsp; After logging in by default ID, you can change the password in User panel
 
