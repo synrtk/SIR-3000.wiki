@@ -52,6 +52,7 @@
 > |Network|nerwork connection status||
 
 ## 3. Setting panel
+&emsp;&emsp;![image](https://github.com/synrtk/SIR-3000/assets/149472847/063ccffc-a8e5-4827-a07c-49845325f71c)
 
 ### 1. Network
 
