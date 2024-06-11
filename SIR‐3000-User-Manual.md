@@ -1,6 +1,6 @@
 # Ch1. Start SIR-3000 web app
 
-## &emsp;1. Install SynIP
+## 1. Install SynIP
 
 &emsp;&emsp; Install SynIP by installer
 
@@ -18,7 +18,7 @@
 
 &emsp;&emsp; ![image](https://github.com/synrtk/SIR-3000/assets/149472847/21e6e193-129f-451c-af50-3d14abaa7173)
 
-## &emsp;2. verify IP and Open setting window
+## 2. verify IP and Open setting window
 
 &emsp;&emsp; In synIP app, you can get IP by 'GetIP' button with selected port and baudrate(default: 115200).<br>&emsp;&emsp; Then, 'Web' button will be able to open setting window
 
@@ -30,7 +30,7 @@
 
 # Ch2. Use SiR-3000 setting web
 
-## &emsp;1. login
+## 1. login
 
 &emsp;&emsp; ![image](https://github.com/synrtk/SIR-3000/assets/149472847/abe0abd0-8d56-4820-913e-4c55fd0996ca)
 
@@ -38,7 +38,7 @@
 
 &emsp; After logging in by default ID, you can change the password in User panel
 
-## &emsp;2. Status panel
+## 2. Status panel
 
 &emsp;&emsp; ![image](https://github.com/synrtk/SIR-3000/assets/149472847/31a16eff-8d59-46ad-a065-cfca490a819e)
 
@@ -51,7 +51,7 @@
 |Status|RTCM message reception status<br>NMEA message generation status|good: blinking|
 |Network|nerwork connection status||
 
-## &emsp;3. Setting panel
+## 3. Setting panel
 
 ### 1. Network
 
