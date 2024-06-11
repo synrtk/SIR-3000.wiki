@@ -103,7 +103,7 @@
 
 &emsp;&emsp; Disabling the Wi-Fi toggle button can disable the wireless LAN interface.<br>&emsp;&emsp; After that, UI will be stop and need refresh.
 
---
+---
 
 ### 2. GNSS
 
