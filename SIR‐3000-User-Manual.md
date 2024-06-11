@@ -1,10 +1,20 @@
-# 1. Install SynIP
+# ch1. Start SIR-3000 web app
+
+## 1. Install and Start SynIP
 
 &emsp;&emsp; Install SynIP by installer
 
+&emsp;&emsp; All installation steps must be allowed without any changes.
+
+![image](https://github.com/synrtk/SIR-3000/assets/149472847/f5bfcbfb-97ef-4bee-bfad-78972dfe6a95)
+![image](https://github.com/synrtk/SIR-3000/assets/149472847/0a0c9f8a-c4f7-43cd-b583-ed05104e07e6)
+![image](https://github.com/synrtk/SIR-3000/assets/149472847/5458426e-4dbb-4159-8578-3816c1f1764f)
+![image](https://github.com/synrtk/SIR-3000/assets/149472847/bb9031e5-283b-47f8-a3b0-11fc234d4fe0)
+![image](https://github.com/synrtk/SIR-3000/assets/149472847/21e6e193-129f-451c-af50-3d14abaa7173)
+
 &emsp;&emsp; ![image](https://github.com/synrtk/SIR-3000/assets/149472847/13b24341-a898-4119-b832-602f72877b6e)
 
-# 2. verify IP and Open setting window
+## 2. verify IP and Open setting window
 
 &emsp;&emsp; In synIP app, you can get IP by 'GetIP' button with selected port and baudrate(default: 115200).<br>&emsp;&emsp; Then, 'Web' button will be able to open setting window
 
@@ -17,7 +27,6 @@
 # 3. Login
 
 &emsp;&emsp; ![image](https://github.com/synrtk/SIR-3000/assets/149472847/4f49156d-7357-45c6-ba9a-554ee9752d17)
-
 
 &emsp; Default ID/Password: admin/admin
 
