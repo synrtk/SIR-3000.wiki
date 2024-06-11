@@ -48,7 +48,8 @@ Status description
 |-|-|-|
 |GNSS Fix|fix status of base and rover|no fix<br>3D-fix<br>DGNSS<br>2D-fix<br>RTK-fix<br>RTK-float<br>|
 |Position|Location information in LLA(H)||
-|Status|rtcm message reception status<br>Nmea message generation status|good: blinking|
+|Status|RTCM message reception status<br>NMEA message generation status|good: blinking|
+|Network|nerwork connection status||
 
 
 # 4. Network Setting
