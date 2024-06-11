@@ -30,7 +30,7 @@
 
 # Ch2. Use SIR-3000 setting web
 
-## 1. login
+## 1. login<br>
 
 &emsp;&emsp; ![image](https://github.com/synrtk/SIR-3000/assets/149472847/abe0abd0-8d56-4820-913e-4c55fd0996ca)
 
