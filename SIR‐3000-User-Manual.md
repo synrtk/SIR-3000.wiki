@@ -28,7 +28,12 @@
 
 &emsp;&emsp; If you changed the Uart's baudrate in setting window afterwards, you should look up the IP with changed baudrate.
 
-# 3. Login
+# Ch2. Use SiR-3000 setting web
+
+![image](https://github.com/synrtk/SIR-3000/assets/149472847/b262ce72-aff0-4c26-b8f8-673897e77ec1)
+
+
+
 
 &emsp;&emsp; ![image](https://github.com/synrtk/SIR-3000/assets/149472847/4f49156d-7357-45c6-ba9a-554ee9752d17)
 
