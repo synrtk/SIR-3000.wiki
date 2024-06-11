@@ -1,6 +1,6 @@
 # Ch1. Start SIR-3000 web app
 
-##&emsp;1. Install SynIP
+## &emsp;1. Install SynIP
 
 &emsp;&emsp; Install SynIP by installer
 
