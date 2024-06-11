@@ -42,17 +42,8 @@
 
 &emsp;&emsp; ![image](https://github.com/synrtk/SIR-3000/assets/149472847/31a16eff-8d59-46ad-a065-cfca490a819e)
 
-> GNSS Fix: Explain the fix mode of base and rover
-> |mode|description|
-> |-|-|
-> |no fix|-|
-> |3D-fix|-|
-> |DGNSS|-|
-> |2D-fix|-|
-> |RTK-fix|-|
-> |RTK-float|-|
-
-
+> Status description
+> |GNSS Fix|fix status of base and rover|
 
 
 # 4. Network Setting
