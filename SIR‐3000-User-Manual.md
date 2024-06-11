@@ -40,16 +40,16 @@
 
 ## 2. Status panel
 
-&emsp;&emsp; ![image](https://github.com/synrtk/SIR-3000/assets/149472847/31a16eff-8d59-46ad-a065-cfca490a819e)
+&emsp;&emsp; <img src="https://github.com/synrtk/SIR-3000/assets/149472847/31a16eff-8d59-46ad-a065-cfca490a819e" width="650" height="400" />
 
-&emsp;&emsp; > Status description
+> Status description
 
-&emsp;&emsp; |information|description|values|
-&emsp;&emsp; |-|-|-|
-&emsp;&emsp; |GNSS Fix|fix status of base and rover|no fix<br>3D-fix<br>DGNSS<br>2D-fix<br>RTK-fix<br>RTK-float<br>|
-&emsp;&emsp; |Position|Location information in LLA(H)||
-&emsp;&emsp; |Status|RTCM message reception status<br>NMEA message generation status|good: blinking|
-&emsp;&emsp; |Network|nerwork connection status||
+|information|description|values|
+|-|-|-|
+|GNSS Fix|fix status of base and rover|no fix<br>3D-fix<br>DGNSS<br>2D-fix<br>RTK-fix<br>RTK-float<br>|
+|Position|Location information in LLA(H)||
+|Status|RTCM message reception status<br>NMEA message generation status|good: blinking|
+|Network|nerwork connection status||
 
 ## 3. Setting panel
 
