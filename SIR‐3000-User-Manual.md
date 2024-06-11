@@ -1,6 +1,6 @@
 # Ch1. Start SIR-3000 web app
 
-## 1. Install and Start SynIP
+&emsp; ## 1. Install SynIP
 
 &emsp;&emsp; Install SynIP by installer
 
@@ -18,9 +18,7 @@
 
 &emsp;&emsp; ![image](https://github.com/synrtk/SIR-3000/assets/149472847/21e6e193-129f-451c-af50-3d14abaa7173)
 
-&emsp;&emsp; ![image](https://github.com/synrtk/SIR-3000/assets/149472847/13b24341-a898-4119-b832-602f72877b6e)
-
-## 2. verify IP and Open setting window
+&emsp; ## 2. verify IP and Open setting window
 
 &emsp;&emsp; In synIP app, you can get IP by 'GetIP' button with selected port and baudrate(default: 115200).<br>&emsp;&emsp; Then, 'Web' button will be able to open setting window
 
