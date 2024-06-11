@@ -45,7 +45,7 @@
 Status description
 |information|description|values|
 |-|-|-|
-|GNSS Fix|fix status of base and rover||
+|GNSS Fix|fix status of base and rover|no fix<br>3D-fix<br>DGNSS<br>2D-fix<br>RTK-fix<br>RTK-float<br>|
 
 
 # 4. Network Setting
