@@ -127,9 +127,9 @@
 
 &emsp;&emsp; You can set up an NTRIP server to receive RTCM.
 
-&emsp;&emsp;![image](https://github.com/synrtk/SIR-3000/assets/149472847/759a8baa-76d4-48c7-990f-989d177bbea2)
-
 &emsp;&emsp; Mount Point can be connected by first connecting to the NTRIP server and then selecting it from the list.
+
+&emsp;&emsp; <img src="https://github.com/synrtk/SIR-3000/assets/149472847/77ba2abe-8f99-47c5-8643-565578a2cb70" width="650" height="400" />
 
 ---
 
