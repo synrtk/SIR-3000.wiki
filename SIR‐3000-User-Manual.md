@@ -28,28 +28,28 @@
 
 &emsp;&emsp; If you changed the Uart's baudrate in setting window afterwards, you should look up the IP with changed baudrate.
 
-# Ch2. Use SiR-3000 setting web
+# Ch2. Use SIR-3000 setting web
 
 ## 1. login
 
 &emsp;&emsp; ![image](https://github.com/synrtk/SIR-3000/assets/149472847/abe0abd0-8d56-4820-913e-4c55fd0996ca)
 
-&emsp; Default ID/Password: admin/admin
+&emsp;&emsp; Default ID/Password: admin/admin
 
-&emsp; After logging in by default ID, you can change the password in User panel
+&emsp;&emsp; After logging in by default ID, you can change the password in User panel
 
 ## 2. Status panel
 
 &emsp;&emsp; ![image](https://github.com/synrtk/SIR-3000/assets/149472847/31a16eff-8d59-46ad-a065-cfca490a819e)
 
-> Status description
+&emsp;&emsp; > Status description
 
-|information|description|values|
-|-|-|-|
-|GNSS Fix|fix status of base and rover|no fix<br>3D-fix<br>DGNSS<br>2D-fix<br>RTK-fix<br>RTK-float<br>|
-|Position|Location information in LLA(H)||
-|Status|RTCM message reception status<br>NMEA message generation status|good: blinking|
-|Network|nerwork connection status||
+&emsp;&emsp; |information|description|values|
+&emsp;&emsp; |-|-|-|
+&emsp;&emsp; |GNSS Fix|fix status of base and rover|no fix<br>3D-fix<br>DGNSS<br>2D-fix<br>RTK-fix<br>RTK-float<br>|
+&emsp;&emsp; |Position|Location information in LLA(H)||
+&emsp;&emsp; |Status|RTCM message reception status<br>NMEA message generation status|good: blinking|
+&emsp;&emsp; |Network|nerwork connection status||
 
 ## 3. Setting panel
 
