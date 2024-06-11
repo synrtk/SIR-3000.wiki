@@ -30,7 +30,7 @@
 
 # Ch2. Use SiR-3000 setting web
 
-![image](https://github.com/synrtk/SIR-3000/assets/149472847/b262ce72-aff0-4c26-b8f8-673897e77ec1)
+![image](https://github.com/synrtk/SIR-3000/assets/149472847/4c7c1b79-2ba6-4808-97c3-68c1dc8c4746)
 
 
 
