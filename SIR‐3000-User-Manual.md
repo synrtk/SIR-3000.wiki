@@ -18,7 +18,7 @@
 
 &emsp;&emsp; ![image](https://github.com/synrtk/SIR-3000/assets/149472847/21e6e193-129f-451c-af50-3d14abaa7173)
 
-##&emsp;2. verify IP and Open setting window
+## &emsp;2. verify IP and Open setting window
 
 &emsp;&emsp; In synIP app, you can get IP by 'GetIP' button with selected port and baudrate(default: 115200).<br>&emsp;&emsp; Then, 'Web' button will be able to open setting window
 
