@@ -50,44 +50,44 @@ Default ID/Password: admin/admin
 
 After logging in by default ID, you can change the password in User panel
 
-<img src="https://github.com/synrtk/SIR-3000/assets/149472847/d595b0d9-1f69-411d-b6ac-ddb194df173c" width="50%" height="50%" />
+<img src="https://github.com/synrtk/SIR-3000/assets/149472847/d595b0d9-1f69-411d-b6ac-ddb194df173c" width="60%" height="60%" />
 
 ## 2. Status panel
 
-<img src="https://github.com/synrtk/SIR-3000/assets/149472847/4dbd8615-9b2d-4c30-a0e8-a22d9468aa34" width="50%" height="50%" />
+<img src="https://github.com/synrtk/SIR-3000/assets/149472847/4dbd8615-9b2d-4c30-a0e8-a22d9468aa34" width="70%" height="70%" />
 
-&emsp;&emsp; > Status description
-
-> |information|description|values|
-> |-|-|-|
-> |GNSS Fix|fix status of base and rover|no fix<br>3D-fix<br>DGNSS<br>2D-fix<br>RTK-fix<br>RTK-float<br>|
-> |Position|Position information in LLA(H)||
-> |Status|RTCM message reception status<br>NMEA message generation status|good: blinking|
-> |Network|network connection status||
+|field|description|values|
+|-|-|-|
+|GNSS Fix|fix status of base and rover|no fix<br>3D-fix<br>DGNSS<br>2D-fix<br>RTK-fix<br>RTK-float<br>|
+|Position|location information of rover||
+|Status|RTCM and NMEA message reception status|blinking: recieving|
+|Network|network connection status||
 
 ## 3. Setting panel
-&emsp;&emsp; <img src="https://github.com/synrtk/SIR-3000/assets/149472847/063ccffc-a8e5-4827-a07c-49845325f71c" width="650" height="400" />
 
-### 1. Network
-&emsp;&emsp; <img src="https://github.com/synrtk/SIR-3000/assets/149472847/eef3e933-1fab-42e4-b143-70ca057a573c" width="650" height="400" />
+<img src="https://github.com/synrtk/SIR-3000/assets/149472847/694d25c7-dc2b-4ab4-ab73-cbeab603c38d" width="70%" height="70%" />
 
-#### &emsp; Select Interface
+### 3.1 Network
 
-&emsp;&emsp; The currently connected interface is displayed on the Connected tab<br>&emsp;&emsp; and the available interface is displayed on the active tab.
+<img src="https://github.com/synrtk/SIR-3000/assets/149472847/04f5104e-08aa-4404-a6ca-58324a4ef88d" width="70%" height="70%" />
 
-&emsp;&emsp;![image](https://github.com/synrtk/SIR-3000/assets/149472847/a82b021c-bcc1-4a52-b5e1-e99f9d7692a2)
+#### 3.1.1 How to change Interface
 
-&emsp;&emsp; After selecting new interface shown in Active, you can change connected interface by pressing the apply button.
+The currently connected interface is displayed on the Connected tab<br>and the available interface is displayed on the active tab.
 
-&emsp;&emsp;![image](https://github.com/synrtk/SIR-3000/assets/149472847/53179787-dccf-44c0-b2cd-455abad7da4e)
+![image](https://github.com/synrtk/SIR-3000/assets/149472847/b36c41be-e4dc-4ebb-b640-358025bf42ba)
 
-#### &emsp; Using static-IP
+After selecting new interface shown in Active, you can change connected interface by pressing the apply button.
 
-&emsp;&emsp; You can use the Static-IP, by turning on the toggle button, specifying Interface, address, Gateway
+![image](https://github.com/synrtk/SIR-3000/assets/149472847/106a14ea-487e-4ee4-aa3d-bea74fbaf9c6)
 
-&emsp;&emsp; and pushing the apply button.
+#### 3.1.2 How to Use static-IP
 
-&emsp;&emsp;![image](https://github.com/synrtk/SIR-3000/assets/149472847/192fdc2a-4728-4ac9-b436-6477563a8772)
+You can use the Static-IP, by turning on the toggle button, specifying Interface, address, Gateway
+
+and pushing the apply button.
+
+![image](https://github.com/synrtk/SIR-3000/assets/149472847/192fdc2a-4728-4ac9-b436-6477563a8772)
 
 &emsp;&emsp; After that, It's going to be log out. You should re-login by new IP.
 
