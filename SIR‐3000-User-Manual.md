@@ -1,4 +1,4 @@
-# Ch1. Start SIR-3000 web app
+# How to run SIR-3000 web UI
 
 ## 1. Install SynIP
 
@@ -18,29 +18,43 @@ All installation steps must be allowed without any changes.
 
 ![image](https://github.com/synrtk/SIR-3000/assets/149472847/21e6e193-129f-451c-af50-3d14abaa7173)
 
-## 2. verify IP and Open setting window
+## 2. Run SynIP and Open Web UI
 
-&emsp;&emsp; In synIP app, you can get IP by 'GetIP' button with selected port and baudrate(default: 115200).<br>&emsp;&emsp; Then, 'Web' button will be able to open setting window
+### step1 
 
-&emsp;&emsp;![image](https://github.com/synrtk/SIR-3000/assets/149472847/2ef09bb0-9194-4e95-ace5-064b54e17a7f)
+click SynIP
 
-&emsp;&emsp;![image](https://github.com/synrtk/SIR-3000/assets/149472847/154b8c42-99cd-4055-bb0a-0076da532ccf)
+![image](https://github.com/synrtk/SIR-3000/assets/149472847/2ef09bb0-9194-4e95-ace5-064b54e17a7f)
 
-&emsp;&emsp; If you changed the Uart's baudrate in setting window afterwards, you should look up the IP with changed baudrate.
+### step2 get IP
 
-# Ch2. Use SIR-3000 setting web
+you can get IP by 'GetIP' button with selected port and baudrate(default: 115200)
+
+![image](https://github.com/synrtk/SIR-3000/assets/149472847/d2a53401-c698-41b6-8425-ffbc7947d8e1)
+
+![image](https://github.com/synrtk/SIR-3000/assets/149472847/b873eda5-8e5d-4be0-93f7-a3c782e31e89)
+
+### step3 Open Web UI
+
+'Web' button will be able to open setting window
+
+![image](https://github.com/synrtk/SIR-3000/assets/149472847/a7ba65fa-8a00-404c-a262-797cedd80c70)
+
+If you changed the Uart's baudrate in setting window afterwards, you should find the IP with changed baudrate.
+
+# How to use SIR-3000 Web UI
 
 ## 1. login
 
-&emsp;&emsp; <img src="https://github.com/synrtk/SIR-3000/assets/149472847/abe0abd0-8d56-4820-913e-4c55fd0996ca" width="650" height="400" />
+Default ID/Password: admin/admin
 
-&emsp;&emsp; Default ID/Password: admin/admin
+After logging in by default ID, you can change the password in User panel
 
-&emsp;&emsp; After logging in by default ID, you can change the password in User panel
+<img src="https://github.com/synrtk/SIR-3000/assets/149472847/d595b0d9-1f69-411d-b6ac-ddb194df173c" width="50%" height="50%" />
 
 ## 2. Status panel
 
-&emsp;&emsp; <img src="https://github.com/synrtk/SIR-3000/assets/149472847/31a16eff-8d59-46ad-a065-cfca490a819e" width="650" height="400" />
+<img src="https://github.com/synrtk/SIR-3000/assets/149472847/4dbd8615-9b2d-4c30-a0e8-a22d9468aa34" width="50%" height="50%" />
 
 &emsp;&emsp; > Status description
 
