@@ -87,7 +87,7 @@ You can use the Static-IP, by turning on the toggle button, specifying Interface
 
 and pushing the apply button.
 
-![image](https://github.com/synrtk/SIR-3000/assets/149472847/192fdc2a-4728-4ac9-b436-6477563a8772)
+![image](https://github.com/synrtk/SIR-3000/assets/149472847/87cdff29-f36b-4cb2-a128-6d37d0a654b6)
 
 &emsp;&emsp; After that, It's going to be log out. You should re-login by new IP.
 
