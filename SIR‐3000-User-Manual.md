@@ -32,11 +32,11 @@ you can get IP by 'GetIP' button with selected port and baudrate(default: 115200
 
 ### step3: Open Web UI
 
-'Web' button will be able to open setting window
+'Web' button can open Web UI
 
 ![image](https://github.com/synrtk/SIR-3000/assets/149472847/7dd2c96d-9699-445c-ab44-f19c599d959f)
 
-If you changed the Uart's baudrate in setting window afterwards, you should find the IP with changed baudrate.
+If you changed the Uart's baudrate in Web UI afterwards, you should find the IP with changed baudrate next time.
 
 # How to use SIR-3000 Web UI
 
@@ -52,6 +52,7 @@ After logging in by default ID, you can change the password in User panel
 
 <img src="https://github.com/synrtk/SIR-3000/assets/149472847/4dbd8615-9b2d-4c30-a0e8-a22d9468aa34" width="70%" height="70%" />
 
+details
 |field|description|values|
 |-|-|-|
 |GNSS Fix|fix status of base and rover|no fix<br>3D-fix<br>DGNSS<br>2D-fix<br>RTK-fix<br>RTK-float<br>|
@@ -61,7 +62,7 @@ After logging in by default ID, you can change the password in User panel
 
 ## 3. Setting panel
 
-<img src="https://github.com/synrtk/SIR-3000/assets/149472847/694d25c7-dc2b-4ab4-ab73-cbeab603c38d" width="80%" height="80%" />
+<img src="https://github.com/synrtk/SIR-3000/assets/149472847/694d25c7-dc2b-4ab4-ab73-cbeab603c38d" width="70%" height="70%" />
 
 ### 3.1 Network
 
@@ -115,28 +116,26 @@ Disabling the Wi-Fi toggle button can disable the wireless LAN interface.<br>Aft
 
 You can select the type of NMEA message you want to send out.
 
-![image](https://github.com/synrtk/SIR-3000/assets/149472847/de7ef600-035d-4010-ad73-05499e53efff)
-
+<img src="https://github.com/synrtk/SIR-3000/assets/149472847/de7ef600-035d-4010-ad73-05499e53efff" width="70%" height="70%" />
 ---
 
 ### 3.3 Output
 
 You can set up and select the network to send out the NMEA message.
 
-![image](https://github.com/synrtk/SIR-3000/assets/149472847/aec147e7-f5f3-4ccd-adb1-35692addeb79)
-
+[<img src="https://github.com/synrtk/SIR-3000/assets/149472847/aec147e7-f5f3-4ccd-adb1-35692addeb79" width="70%" height="70%" />](https://github.com/synrtk/SIR-3000/assets/149472847/aec147e7-f5f3-4ccd-adb1-35692addeb79)
 ---
 
 ### 3.4 NTRIP
-![image](https://github.com/synrtk/SIR-3000/assets/149472847/6153540f-e5b5-4342-9fbf-dd51cb3cda0a)
+[<img src="https://github.com/synrtk/SIR-3000/assets/149472847/6153540f-e5b5-4342-9fbf-dd51cb3cda0a" width="70%" height="70%" />]
 
 #### 3.4.1 Step1: connect NTRIP Server
 
-You can set up an NTRIP server to receive RTCM.
+put You can set up an NTRIP server to receive RTCM.
 
 ![image](https://github.com/synrtk/SIR-3000/assets/149472847/33527350-708c-42b0-8f4b-4ad933ad3b35)
 
-#### 3.4.2 Step2: connect Mount Point
+#### 3.4.2 Step2: get Mount Point
 
 Mount Point can be connected by selecting it from the list.
 
