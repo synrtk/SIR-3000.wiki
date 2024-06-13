@@ -117,6 +117,7 @@ Disabling the Wi-Fi toggle button can disable the wireless LAN interface.<br>Aft
 You can select the type of NMEA message you want to send out.
 
 <img src="https://github.com/synrtk/SIR-3000/assets/149472847/de7ef600-035d-4010-ad73-05499e53efff" width="70%" height="70%" />
+
 ---
 
 ### 3.3 Output
@@ -124,9 +125,11 @@ You can select the type of NMEA message you want to send out.
 You can set up and select the network to send out the NMEA message.
 
 [<img src="https://github.com/synrtk/SIR-3000/assets/149472847/aec147e7-f5f3-4ccd-adb1-35692addeb79" width="70%" height="70%" />](https://github.com/synrtk/SIR-3000/assets/149472847/aec147e7-f5f3-4ccd-adb1-35692addeb79)
+
 ---
 
 ### 3.4 NTRIP
+
 [<img src="https://github.com/synrtk/SIR-3000/assets/149472847/6153540f-e5b5-4342-9fbf-dd51cb3cda0a" width="70%" height="70%" />]
 
 #### 3.4.1 Step1: connect NTRIP Server
