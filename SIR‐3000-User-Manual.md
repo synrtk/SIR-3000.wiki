@@ -76,7 +76,7 @@ After selecting new interface in Active tab, you can change connected interface 
 
 ![image](https://github.com/synrtk/SIR-3000/assets/149472847/106a14ea-487e-4ee4-aa3d-bea74fbaf9c6)
 
-#### 3.1.2 How to Use static-IP
+#### 3.1.2 How to configure static-IP
 
 You can use a static IP address, by turning on the toggle button, specifying Interface, address, Gateway
 
@@ -84,7 +84,7 @@ You can use a static IP address, by turning on the toggle button, specifying Int
 
 After that, it's going to be logged out. You should re-log in with a new IP.
 
-#### 3.1.3 How to Use Wi-Fi
+#### 3.1.3 How to configure Wi-Fi
 
 When you activate the Wi-Fi toggle button, a list of connectable APs appears.
 
@@ -92,11 +92,7 @@ When you activate the Wi-Fi toggle button, a list of connectable APs appears.
 
 You can connect an AP by clicking on it from the list
 
-If the connection is successful,<br>the active tab displays the wireless LAN interface, and the Wi-Fi connected tab shows the connected AP 
-
-![image](https://github.com/synrtk/SIR-3000/assets/149472847/981e2ad3-6ddc-41e4-9017-26a1b5c6adbc)
-
-![image](https://github.com/synrtk/SIR-3000/assets/149472847/a382be45-8522-4960-ae10-4c9f151ae1f8)
+If the connection is successful, you can see “wlan0” in 3.1.1 “Active” list. 
 
 Refresh Icon![image](https://github.com/synrtk/SIR-3000/assets/149472847/cfde342c-50a5-4811-bfc2-e2ae5df8da62) can renew the connectable APs
 
