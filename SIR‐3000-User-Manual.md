@@ -70,23 +70,21 @@ details
 
 #### 3.1.1 How to change Interface
 
-The currently connected interface is displayed on the Connected tab<br>and the available interface is displayed on the active tab.
+The currently connected interface is displayed on the Connected tab<br>and the available interfaces are displayed on the active tab.
 
 ![image](https://github.com/synrtk/SIR-3000/assets/149472847/b36c41be-e4dc-4ebb-b640-358025bf42ba)
 
-After selecting new interface shown in Active, you can change connected interface by pressing the apply button.
+After selecting new interface in Active tab, you can change connected interface by pressing the apply button.
 
 ![image](https://github.com/synrtk/SIR-3000/assets/149472847/106a14ea-487e-4ee4-aa3d-bea74fbaf9c6)
 
 #### 3.1.2 How to Use static-IP
 
-You can use the Static-IP, by turning on the toggle button, specifying Interface, address, Gateway
-
-and pushing the apply button.
+You can use a static IP address, by turning on the toggle button, specifying Interface, address, Gateway
 
 ![image](https://github.com/synrtk/SIR-3000/assets/149472847/87cdff29-f36b-4cb2-a128-6d37d0a654b6)
 
-After that, It's going to be log out. You should re-login by new IP.
+After that, it's going to be logged out. You should re-log in with a new IP.
 
 #### 3.1.3 How to Use Wi-Fi
 
@@ -94,9 +92,9 @@ When you activate the Wi-Fi toggle button, a list of connectable APs appears.
 
 ![image](https://github.com/synrtk/SIR-3000/assets/149472847/68c960c7-7350-4b87-a41e-b4f2d71c7a27)
 
-You can connect by clicking on an AP from the list
+You can connect an AP by clicking on it from the list
 
-If the connection is successful,<br>the active tab displays the wireless LAN interface and the Wi-Fi connected tab shows the connected AP 
+If the connection is successful,<br>the active tab displays the wireless LAN interface, and the Wi-Fi connected tab shows the connected AP 
 
 ![image](https://github.com/synrtk/SIR-3000/assets/149472847/981e2ad3-6ddc-41e4-9017-26a1b5c6adbc)
 
@@ -108,7 +106,7 @@ Gear Icon![image](https://github.com/synrtk/SIR-3000/assets/149472847/ad58cb07-a
 
 &emsp;&emsp;![image](https://github.com/synrtk/SIR-3000/assets/149472847/15562f6d-cfbd-4ef4-8222-6b5874634bdd)
 
-Disabling the Wi-Fi toggle button can disable the wireless LAN interface.<br>After that, UI will be stop and need to be refresh.
+Turning off the Wi-Fi toggle button can disable the wireless LAN interface.<br>After that, the UI will stop and need to be refreshed.
 
 ---
 
@@ -134,13 +132,13 @@ You can set up and select the network to send out the NMEA message.
 
 #### 3.4.1 Step1: connect NTRIP Server
 
-You can set up an NTRIP server to receive RTCM.
+You can set up an NTRIP server to get possible mount points.
 
 ![image](https://github.com/synrtk/SIR-3000/assets/149472847/33527350-708c-42b0-8f4b-4ad933ad3b35)
 
 #### 3.4.2 Step2: get Mount Point
 
-Mount Point can be connected by selecting it from the list.
+A mount point can be connected by selecting it from the list.
 
 <img src="https://github.com/synrtk/SIR-3000/assets/149472847/c0d5bc9d-1360-4c58-9688-488c294e1f6f" width="100%" height="100%" />
 
@@ -148,7 +146,7 @@ Mount Point can be connected by selecting it from the list.
 
 ### 3.5 Update
 
-You can update the firmware to latest version.
+You can update the firmware to the latest version.
 
 <img src="https://github.com/synrtk/SIR-3000/assets/149472847/d677596a-6ae0-4c20-893e-d51d9bd24b38" width="100%" height="100%" />
 
@@ -170,5 +168,5 @@ You can change the password.
 
 password regulation
 * 15 > length > 8
-* must contain letters, numbers, special characters
+* must contains letter, number and special character
 * default password 'admin' available
