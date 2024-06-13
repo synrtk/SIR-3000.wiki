@@ -114,7 +114,7 @@ Turning off the Wi-Fi toggle button can disable the wireless LAN interface.<br>A
 
 You can select the type of NMEA message you want to send out.
 
-<img src="https://github.com/synrtk/SIR-3000/assets/149472847/de7ef600-035d-4010-ad73-05499e53efff" width="100%" height="100%" />
+<img src="https://github.com/synrtk/SIR-3000/assets/149472847/c4418ac0-6d01-4b50-b2d3-9bf572d8afa1" width="100%" height="100%" />
 
 ---
 
