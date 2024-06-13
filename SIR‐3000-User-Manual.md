@@ -166,6 +166,7 @@ You can change the password.
 
 ![image](https://github.com/synrtk/SIR-3000/assets/149472847/47f53073-3f7f-4933-919a-6e03564e5f13)
 
-<br> The password must be no less than 8 digits and no more than 15 digits, including letters, numbers, and special characters.<br>&emsp;&emsp; And can be changed to the initial password.
-
-&emsp;&emsp;![image](https://github.com/synrtk/SIR-3000/assets/149472847/2c9f853b-5578-4d62-900d-51907162e0c5)
+password regulation
+* 15 > length > 8
+* must contain letters, numbers, special characters
+* default password 'admin' available
