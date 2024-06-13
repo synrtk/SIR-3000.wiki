@@ -50,7 +50,6 @@ After logging in by default ID, you can change the password in User panel
 
 ## 2. Status panel
 
-![image](https://github.com/synrtk/SIR-3000/assets/149472847/4dbd8615-9b2d-4c30-a0e8-a22d9468aa34)
 <img src="https://github.com/synrtk/SIR-3000/assets/149472847/4dbd8615-9b2d-4c30-a0e8-a22d9468aa34" width="100%" height="100%" />
 
 details
@@ -135,7 +134,7 @@ You can set up and select the network to send out the NMEA message.
 
 #### 3.4.1 Step1: connect NTRIP Server
 
-put You can set up an NTRIP server to receive RTCM.
+You can set up an NTRIP server to receive RTCM.
 
 ![image](https://github.com/synrtk/SIR-3000/assets/149472847/33527350-708c-42b0-8f4b-4ad933ad3b35)
 
