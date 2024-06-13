@@ -148,7 +148,7 @@ Mount Point can be connected by selecting it from the list.
 
 ### 3.5 Update
 
-You can update the firmware of your device.
+You can update the firmware to latest version.
 
 <img src="https://github.com/synrtk/SIR-3000/assets/149472847/d677596a-6ae0-4c20-893e-d51d9bd24b38" width="70%" height="70%" />
 
