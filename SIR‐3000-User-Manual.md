@@ -130,7 +130,7 @@ You can set up and select the network to send out the NMEA message.
 
 ### 3.4 NTRIP
 
-[<img src="https://github.com/synrtk/SIR-3000/assets/149472847/6153540f-e5b5-4342-9fbf-dd51cb3cda0a" width="70%" height="70%" />]
+<img src="https://github.com/synrtk/SIR-3000/assets/149472847/6153540f-e5b5-4342-9fbf-dd51cb3cda0a" width="70%" height="70%" />
 
 #### 3.4.1 Step1: connect NTRIP Server
 
@@ -142,7 +142,7 @@ put You can set up an NTRIP server to receive RTCM.
 
 Mount Point can be connected by selecting it from the list.
 
-![image](https://github.com/synrtk/SIR-3000/assets/149472847/c0d5bc9d-1360-4c58-9688-488c294e1f6f)
+[<img src="https://github.com/synrtk/SIR-3000/assets/149472847/c0d5bc9d-1360-4c58-9688-488c294e1f6f" width="70%" height="70%" />]
 
 ---
 
