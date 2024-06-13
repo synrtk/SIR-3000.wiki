@@ -61,7 +61,7 @@ After logging in by default ID, you can change the password in User panel
 
 ## 3. Setting panel
 
-<img src="https://github.com/synrtk/SIR-3000/assets/149472847/694d25c7-dc2b-4ab4-ab73-cbeab603c38d" width="70%" height="70%" />
+<img src="https://github.com/synrtk/SIR-3000/assets/149472847/694d25c7-dc2b-4ab4-ab73-cbeab603c38d" width="80%" height="80%" />
 
 ### 3.1 Network
 
