@@ -20,25 +20,21 @@ All installation steps must be allowed without any changes.
 
 ## 2. Run SynIP and Open Web UI
 
-### step1 
-
-click SynIP
+### step1: Run SynIP
 
 ![image](https://github.com/synrtk/SIR-3000/assets/149472847/2ef09bb0-9194-4e95-ace5-064b54e17a7f)
 
-### step2 get IP
+### step2: get IP
 
 you can get IP by 'GetIP' button with selected port and baudrate(default: 115200)
 
-![image](https://github.com/synrtk/SIR-3000/assets/149472847/d2a53401-c698-41b6-8425-ffbc7947d8e1)
+![image](https://github.com/synrtk/SIR-3000/assets/149472847/d07ca453-eb95-490e-ba55-4140e469edf4)
 
-![image](https://github.com/synrtk/SIR-3000/assets/149472847/b873eda5-8e5d-4be0-93f7-a3c782e31e89)
-
-### step3 Open Web UI
+### step3: Open Web UI
 
 'Web' button will be able to open setting window
 
-![image](https://github.com/synrtk/SIR-3000/assets/149472847/a7ba65fa-8a00-404c-a262-797cedd80c70)
+![image](https://github.com/synrtk/SIR-3000/assets/149472847/7dd2c96d-9699-445c-ab44-f19c599d959f)
 
 If you changed the Uart's baudrate in setting window afterwards, you should find the IP with changed baudrate.
 
@@ -89,86 +85,87 @@ and pushing the apply button.
 
 ![image](https://github.com/synrtk/SIR-3000/assets/149472847/87cdff29-f36b-4cb2-a128-6d37d0a654b6)
 
-&emsp;&emsp; After that, It's going to be log out. You should re-login by new IP.
+After that, It's going to be log out. You should re-login by new IP.
 
-#### &emsp; Wi-Fi setting
+#### 3.1.3 How to Use Wi-Fi
 
-&emsp;&emsp; When you activate the Wi-Fi toggle button, a list of connectable APs appears.
+When you activate the Wi-Fi toggle button, a list of connectable APs appears.
 
-&emsp;&emsp;![image](https://github.com/synrtk/SIR-3000/assets/149472847/52d28609-56a4-47bc-8d7a-78a941558440)
+![image](https://github.com/synrtk/SIR-3000/assets/149472847/68c960c7-7350-4b87-a41e-b4f2d71c7a27)
 
-&emsp;&emsp; You can connect by clicking on an AP from the list
+You can connect by clicking on an AP from the list
 
-&emsp;&emsp; If the connection is successful,<br> &emsp;&emsp; the active tab displays the wireless LAN interface and the Wi-Fi connected tab shows the connected AP 
+If the connection is successful,<br>the active tab displays the wireless LAN interface and the Wi-Fi connected tab shows the connected AP 
 
-&emsp;&emsp;![image](https://github.com/synrtk/SIR-3000/assets/149472847/021ebb46-65bf-43fc-bba0-cfb0310d43e1)
+![image](https://github.com/synrtk/SIR-3000/assets/149472847/981e2ad3-6ddc-41e4-9017-26a1b5c6adbc)
 
-&emsp;&emsp;![image](https://github.com/synrtk/SIR-3000/assets/149472847/033f74a6-b974-4baa-a98a-995fded87e20)
+![image](https://github.com/synrtk/SIR-3000/assets/149472847/a382be45-8522-4960-ae10-4c9f151ae1f8)
 
-&emsp;&emsp; Refresh Icon![image](https://github.com/synrtk/SIR-3000/assets/149472847/cfde342c-50a5-4811-bfc2-e2ae5df8da62) can renew the connectable APs
+Refresh Icon![image](https://github.com/synrtk/SIR-3000/assets/149472847/cfde342c-50a5-4811-bfc2-e2ae5df8da62) can renew the connectable APs
 
-&emsp;&emsp; Gear Icon![image](https://github.com/synrtk/SIR-3000/assets/149472847/ad58cb07-abb1-494e-8fde-ad7d2698e213) can change the saved password of the AP
+Gear Icon![image](https://github.com/synrtk/SIR-3000/assets/149472847/ad58cb07-abb1-494e-8fde-ad7d2698e213) can change the saved password of the AP
 
 &emsp;&emsp;![image](https://github.com/synrtk/SIR-3000/assets/149472847/15562f6d-cfbd-4ef4-8222-6b5874634bdd)
 
-&emsp;&emsp; Disabling the Wi-Fi toggle button can disable the wireless LAN interface.<br>&emsp;&emsp; After that, UI will be stop and need refresh.
+Disabling the Wi-Fi toggle button can disable the wireless LAN interface.<br>After that, UI will be stop and need to be refresh.
 
 ---
 
-### 2. GNSS
+### 3.2 GNSS
 
-&emsp;&emsp; <img src="https://github.com/synrtk/SIR-3000/assets/149472847/666a8dab-1e70-4753-8b57-047d44aff3ec" width="650" height="400" />
+You can select the type of NMEA message you want to send out.
 
-&emsp;&emsp; You can select the type of NMEA message you want to send out.
-
-&emsp;&emsp;![image](https://github.com/synrtk/SIR-3000/assets/149472847/181ea71e-5f98-44d4-a1e4-a4ac434c75e4)
+![image](https://github.com/synrtk/SIR-3000/assets/149472847/de7ef600-035d-4010-ad73-05499e53efff)
 
 ---
 
-### 3. Output
-
-&emsp;&emsp; <img src="https://github.com/synrtk/SIR-3000/assets/149472847/f0a1252d-5114-42f9-9af9-df0d0b8d30b7" width="650" height="400" />
+### 3.3 Output
 
 &emsp;&emsp; You can set up and select the network to send out the NMEA message.
 
-&emsp;&emsp;![image](https://github.com/synrtk/SIR-3000/assets/149472847/4d400533-3419-48eb-89ff-ceea20cc122c)
+![image](https://github.com/synrtk/SIR-3000/assets/149472847/aec147e7-f5f3-4ccd-adb1-35692addeb79)
 
 ---
 
-### 4. NTRIP
+### 3.4 NTRIP
+![image](https://github.com/synrtk/SIR-3000/assets/149472847/6153540f-e5b5-4342-9fbf-dd51cb3cda0a)
 
-&emsp;&emsp; <img src="https://github.com/synrtk/SIR-3000/assets/149472847/534ab746-0ee5-4d08-8f8d-a5293495fad6" width="650" height="400" />
+#### 3.4.1 Step1: connect NTRIP Server
 
-&emsp;&emsp; You can set up an NTRIP server to receive RTCM.
+You can set up an NTRIP server to receive RTCM.
 
-&emsp;&emsp; Mount Point can be connected by first connecting to the NTRIP server and then selecting it from the list.
+![image](https://github.com/synrtk/SIR-3000/assets/149472847/33527350-708c-42b0-8f4b-4ad933ad3b35)
 
-&emsp;&emsp; <img src="https://github.com/synrtk/SIR-3000/assets/149472847/77ba2abe-8f99-47c5-8643-565578a2cb70" width="650" height="400" />
+#### 3.4.2 Step2: connect Mount Point
 
----
+Mount Point can be connected by selecting it from the list.
 
-### 5. Update
-
-&emsp;&emsp; <img src="https://github.com/synrtk/SIR-3000/assets/149472847/71c69699-fb33-4cb2-81bf-9875d471aa76" width="650" height="400" />
-
-&emsp;&emsp; You can update the firmware of your device.
+![image](https://github.com/synrtk/SIR-3000/assets/149472847/c0d5bc9d-1360-4c58-9688-488c294e1f6f)
 
 ---
 
-### 6. logging
+### 3.5 Update
 
-&emsp;&emsp; <img src="https://github.com/synrtk/SIR-3000/assets/149472847/1ce9f8ef-3fb4-40b0-a5fb-1e074ff50d46" width="650" height="400" />
+You can update the firmware of your device.
 
-&emsp;&emsp; You can verify that the NMEA message is being generated well by turning on the toggle button.
-
-&emsp;&emsp;![image](https://github.com/synrtk/SIR-3000/assets/149472847/f4717fed-5ad0-42b9-b67f-b706a62b5b55)
+![image](https://github.com/synrtk/SIR-3000/assets/149472847/d677596a-6ae0-4c20-893e-d51d9bd24b38)
 
 ---
 
-### 7. User
+### 3.6 logging
 
-&emsp;&emsp; <img src="https://github.com/synrtk/SIR-3000/assets/149472847/acf2c983-3620-49cd-9ccb-9cbc468603bf" width="650" height="400" />
+You can check the NMEA messages.
 
-&emsp;&emsp; You can change the password.<br>&emsp;&emsp; The password must be no less than 8 digits and no more than 15 digits, including letters, numbers, and special characters.<br>&emsp;&emsp; And can be changed to the initial password.
+![image](https://github.com/synrtk/SIR-3000/assets/149472847/96c1d3db-8f39-4efb-b742-38221a4f9bb0)
+
+---
+
+### 3.7 User
+
+You can change the password.
+
+![image](https://github.com/synrtk/SIR-3000/assets/149472847/47f53073-3f7f-4933-919a-6e03564e5f13)
+
+<br> The password must be no less than 8 digits and no more than 15 digits, including letters, numbers, and special characters.<br>&emsp;&emsp; And can be changed to the initial password.
 
 &emsp;&emsp;![image](https://github.com/synrtk/SIR-3000/assets/149472847/2c9f853b-5578-4d62-900d-51907162e0c5)
