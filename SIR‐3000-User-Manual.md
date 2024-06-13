@@ -121,7 +121,7 @@ You can select the type of NMEA message you want to send out.
 
 ### 3.3 Output
 
-&emsp;&emsp; You can set up and select the network to send out the NMEA message.
+You can set up and select the network to send out the NMEA message.
 
 ![image](https://github.com/synrtk/SIR-3000/assets/149472847/aec147e7-f5f3-4ccd-adb1-35692addeb79)
 
