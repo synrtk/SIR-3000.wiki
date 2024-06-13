@@ -50,7 +50,7 @@ After logging in by default ID, you can change the password in User panel
 
 ## 2. Status panel
 
-<img src="https://github.com/synrtk/SIR-3000/assets/149472847/4dbd8615-9b2d-4c30-a0e8-a22d9468aa34" width="90%" height="90%" />
+<img src="https://github.com/synrtk/SIR-3000/assets/149472847/4dbd8615-9b2d-4c30-a0e8-a22d9468aa34" width="100%" height="100%" />
 
 details
 |field|description|values|
@@ -62,11 +62,11 @@ details
 
 ## 3. Setting panel
 
-<img src="https://github.com/synrtk/SIR-3000/assets/149472847/694d25c7-dc2b-4ab4-ab73-cbeab603c38d" width="90%" height="90%" />
+<img src="https://github.com/synrtk/SIR-3000/assets/149472847/694d25c7-dc2b-4ab4-ab73-cbeab603c38d" width="100%" height="100%" />
 
 ### 3.1 Network
 
-<img src="https://github.com/synrtk/SIR-3000/assets/149472847/04f5104e-08aa-4404-a6ca-58324a4ef88d" width="90%" height="90%" />
+<img src="https://github.com/synrtk/SIR-3000/assets/149472847/04f5104e-08aa-4404-a6ca-58324a4ef88d" width="100%" height="100%" />
 
 #### 3.1.1 How to change Interface
 
@@ -116,7 +116,7 @@ Disabling the Wi-Fi toggle button can disable the wireless LAN interface.<br>Aft
 
 You can select the type of NMEA message you want to send out.
 
-<img src="https://github.com/synrtk/SIR-3000/assets/149472847/de7ef600-035d-4010-ad73-05499e53efff" width="90%" height="90%" />
+<img src="https://github.com/synrtk/SIR-3000/assets/149472847/de7ef600-035d-4010-ad73-05499e53efff" width="100%" height="100%" />
 
 ---
 
@@ -124,13 +124,13 @@ You can select the type of NMEA message you want to send out.
 
 You can set up and select the network to send out the NMEA message.
 
-[<img src="https://github.com/synrtk/SIR-3000/assets/149472847/aec147e7-f5f3-4ccd-adb1-35692addeb79" width="90%" height="90%" />](https://github.com/synrtk/SIR-3000/assets/149472847/aec147e7-f5f3-4ccd-adb1-35692addeb79)
+[<img src="https://github.com/synrtk/SIR-3000/assets/149472847/aec147e7-f5f3-4ccd-adb1-35692addeb79" width="100%" height="100%" />](https://github.com/synrtk/SIR-3000/assets/149472847/aec147e7-f5f3-4ccd-adb1-35692addeb79)
 
 ---
 
 ### 3.4 NTRIP
 
-<img src="https://github.com/synrtk/SIR-3000/assets/149472847/6153540f-e5b5-4342-9fbf-dd51cb3cda0a" width="90%" height="90%" />
+<img src="https://github.com/synrtk/SIR-3000/assets/149472847/6153540f-e5b5-4342-9fbf-dd51cb3cda0a" width="100%" height="100%" />
 
 #### 3.4.1 Step1: connect NTRIP Server
 
@@ -142,7 +142,7 @@ put You can set up an NTRIP server to receive RTCM.
 
 Mount Point can be connected by selecting it from the list.
 
-<img src="https://github.com/synrtk/SIR-3000/assets/149472847/c0d5bc9d-1360-4c58-9688-488c294e1f6f" width="90%" height="90%" />
+<img src="https://github.com/synrtk/SIR-3000/assets/149472847/c0d5bc9d-1360-4c58-9688-488c294e1f6f" width="100%" height="100%" />
 
 ---
 
@@ -150,7 +150,7 @@ Mount Point can be connected by selecting it from the list.
 
 You can update the firmware to latest version.
 
-<img src="https://github.com/synrtk/SIR-3000/assets/149472847/d677596a-6ae0-4c20-893e-d51d9bd24b38" width="90%" height="90%" />
+<img src="https://github.com/synrtk/SIR-3000/assets/149472847/d677596a-6ae0-4c20-893e-d51d9bd24b38" width="100%" height="100%" />
 
 ---
 
@@ -158,7 +158,7 @@ You can update the firmware to latest version.
 
 You can check the NMEA messages.
 
-<img src="https://github.com/synrtk/SIR-3000/assets/149472847/96c1d3db-8f39-4efb-b742-38221a4f9bb0" width="90%" height="90%" />
+<img src="https://github.com/synrtk/SIR-3000/assets/149472847/96c1d3db-8f39-4efb-b742-38221a4f9bb0" width="100%" height="100%" />
 
 ---
 
@@ -166,7 +166,7 @@ You can check the NMEA messages.
 
 You can change the password.
 
-<img src="https://github.com/synrtk/SIR-3000/assets/149472847/47f53073-3f7f-4933-919a-6e03564e5f13" width="90%" height="90%" />
+<img src="https://github.com/synrtk/SIR-3000/assets/149472847/47f53073-3f7f-4933-919a-6e03564e5f13" width="100%" height="100%" />
 
 password regulation
 * 15 > length > 8
