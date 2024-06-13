@@ -62,8 +62,6 @@ details
 
 ## 3. Setting panel
 
-<img src="https://github.com/synrtk/SIR-3000/assets/149472847/694d25c7-dc2b-4ab4-ab73-cbeab603c38d" width="100%" height="100%" />
-
 ### 3.1 Network
 
 <img src="https://github.com/synrtk/SIR-3000/assets/149472847/04f5104e-08aa-4404-a6ca-58324a4ef88d" width="100%" height="100%" />
