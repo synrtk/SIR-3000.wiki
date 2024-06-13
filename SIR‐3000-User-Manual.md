@@ -142,7 +142,7 @@ put You can set up an NTRIP server to receive RTCM.
 
 Mount Point can be connected by selecting it from the list.
 
-[<img src="https://github.com/synrtk/SIR-3000/assets/149472847/c0d5bc9d-1360-4c58-9688-488c294e1f6f" width="70%" height="70%" />]
+<img src="https://github.com/synrtk/SIR-3000/assets/149472847/c0d5bc9d-1360-4c58-9688-488c294e1f6f" width="70%" height="70%" />
 
 ---
 
@@ -150,7 +150,7 @@ Mount Point can be connected by selecting it from the list.
 
 You can update the firmware of your device.
 
-![image](https://github.com/synrtk/SIR-3000/assets/149472847/d677596a-6ae0-4c20-893e-d51d9bd24b38)
+<img src="https://github.com/synrtk/SIR-3000/assets/149472847/d677596a-6ae0-4c20-893e-d51d9bd24b38" width="70%" height="70%" />
 
 ---
 
@@ -158,7 +158,7 @@ You can update the firmware of your device.
 
 You can check the NMEA messages.
 
-![image](https://github.com/synrtk/SIR-3000/assets/149472847/96c1d3db-8f39-4efb-b742-38221a4f9bb0)
+<img src="https://github.com/synrtk/SIR-3000/assets/149472847/96c1d3db-8f39-4efb-b742-38221a4f9bb0" width="70%" height="70%" />
 
 ---
 
@@ -166,7 +166,7 @@ You can check the NMEA messages.
 
 You can change the password.
 
-![image](https://github.com/synrtk/SIR-3000/assets/149472847/47f53073-3f7f-4933-919a-6e03564e5f13)
+<img src="https://github.com/synrtk/SIR-3000/assets/149472847/47f53073-3f7f-4933-919a-6e03564e5f13" width="70%" height="70%" />
 
 password regulation
 * 15 > length > 8
