@@ -140,9 +140,9 @@ A mount point can be connected by selecting it from the list.
 
 ### 3.5 Update
 
-You can update the firmware to the latest version.
+You can update the firmware or server to the latest version.
 
-<img src="https://github.com/synrtk/SIR-3000/assets/149472847/d677596a-6ae0-4c20-893e-d51d9bd24b38" width="100%" height="100%" />
+<img src="https://github.com/user-attachments/assets/9609f5f0-fc04-4080-b967-bbe3d76a6261" width="100%" height="100%" />
 
 ---
 
