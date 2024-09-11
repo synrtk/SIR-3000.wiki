@@ -27,10 +27,9 @@
 
     - A. SynMC Data incoming status
         
-        - ![image](https://github.com/user-attachments/assets/3270e415-897d-4fa2-b3b9-31c6704ffb6b):SynMC data incoming
-        - SynMC data not incoming
-        ![image.png](image%201.png)
-        
+        - ![image](https://github.com/user-attachments/assets/3270e415-897d-4fa2-b3b9-31c6704ffb6b) SynMC data incoming
+        - ![image 1](https://github.com/user-attachments/assets/f729c8fb-7d32-497b-9ba3-0e12d6b4840c) SynMC data not incoming
+
     - B. SynPC connected status
         - SynPC connected
             
