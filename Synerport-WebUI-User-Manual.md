@@ -39,9 +39,8 @@
     ![%EC%8A%A4%ED%81%AC%EB%A6%B0%EC%83%B7_2024-09-10_133425](https://github.com/user-attachments/assets/d0e5bb6d-4047-49cd-90dc-6e12aa1ea26c)
     
     - A. SynMC Data incoming status
-
         - <img src="https://github.com/user-attachments/assets/1ea70a96-248f-4ad1-a143-7c2a40d474d7" width="5%" height="5%" /> Data incoming
-        - ![image 5](https://github.com/user-attachments/assets/d6fd24a2-1d0f-4085-ae36-3c491153706f) Data not incoming
+        - <img src="https://github.com/user-attachments/assets/d6fd24a2-1d0f-4085-ae36-3c491153706f" width="5%" height="5%" /> Data not incoming
             
     - B. SynPC connected status
         - ![image 2](https://github.com/user-attachments/assets/de0f237a-f85d-4264-89fd-10a88591855b) SynPC connected
