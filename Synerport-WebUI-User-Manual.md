@@ -18,12 +18,13 @@
 
 # 3. Drone
 
-![스크린샷 2024-09-10 131835.png](%25EC%258A%25A4%25ED%2581%25AC%25EB%25A6%25B0%25EC%2583%25B7_2024-09-10_131835.png)
+![%EC%8A%A4%ED%81%AC%EB%A6%B0%EC%83%B7_2024-09-10_131835](https://github.com/user-attachments/assets/e394570e-801a-4fc9-b717-ba3d83171791)
 
 1. Drone
     
-    ![스크린샷 2024-09-10 132413.png](%25EC%258A%25A4%25ED%2581%25AC%25EB%25A6%25B0%25EC%2583%25B7_2024-09-10_132413.png)
-    
+    ![%EC%8A%A4%ED%81%AC%EB%A6%B0%EC%83%B7_2024-09-10_132413](https://github.com/user-attachments/assets/7a72b6a4-ea5a-4219-ba45-12fd7e1a1fcb)
+
+
     - A. SynMC Data incoming status
         
         
