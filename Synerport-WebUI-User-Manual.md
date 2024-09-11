@@ -27,8 +27,7 @@
 
     - A. SynMC Data incoming status
         
-        - SynMC data incoming
-        ![image.png](image.png)
+        - ![image](https://github.com/user-attachments/assets/3270e415-897d-4fa2-b3b9-31c6704ffb6b):SynMC data incoming
         - SynMC data not incoming
         ![image.png](image%201.png)
         
