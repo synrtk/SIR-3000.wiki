@@ -27,14 +27,11 @@
 
     - A. SynMC Data incoming status
         
-        
+        - SynMC data incoming
         ![image.png](image.png)
-        
+        - SynMC data not incoming
         ![image.png](image%201.png)
         
-        | data incoming |
-        | --- |
-        | data not incoming |
     - B. SynPC connected status
         - SynPC connected
             
