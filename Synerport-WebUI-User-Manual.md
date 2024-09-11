@@ -31,17 +31,12 @@
         - ![image 1](https://github.com/user-attachments/assets/f729c8fb-7d32-497b-9ba3-0e12d6b4840c) SynMC data not incoming
 
     - B. SynPC connected status
-        - SynPC connected
-            
-            ![image.png](image%202.png)
-            
-        - SynPC disconnected
-            
-            ![image.png](image%203.png)
-            
+        - ![image 2](https://github.com/user-attachments/assets/6230d794-1a73-4f7a-acdb-be2a37f83d83) SynPC connected
+        - ![image 3](https://github.com/user-attachments/assets/b7ed8086-1627-48fc-ba4a-258739e5687d) SynPC disconnected
+
 2. Flight status
-    
-    ![스크린샷 2024-09-10 133425.png](%25EC%258A%25A4%25ED%2581%25AC%25EB%25A6%25B0%25EC%2583%25B7_2024-09-10_133425.png)
+
+    ![%EC%8A%A4%ED%81%AC%EB%A6%B0%EC%83%B7_2024-09-10_133425](https://github.com/user-attachments/assets/d0e5bb6d-4047-49cd-90dc-6e12aa1ea26c)
     
     - A. SynMC Data incoming status
         - Data incoming
