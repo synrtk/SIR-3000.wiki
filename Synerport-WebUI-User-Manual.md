@@ -47,3 +47,14 @@
             
         - ![image 3](https://github.com/user-attachments/assets/ab8aa2c0-4ca0-4a9f-ab4e-9031c39be327) SynPC disconnected
           
+# 4. Setting
+
+![%EC%8A%A4%ED%81%AC%EB%A6%B0%EC%83%B7_2024-09-10_134915](https://github.com/user-attachments/assets/56b8e409-9020-4c45-9a22-9692bc6b84a4)
+
+1. Change password
+    
+    ![Untitled](https://github.com/user-attachments/assets/c545af37-b67a-492c-ba5a-d4a12205707d)
+    
+    - password regulation
+        - 15 > length > 8
+        - must contains letter, number and special character
