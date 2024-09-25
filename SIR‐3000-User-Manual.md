@@ -168,4 +168,4 @@ password regulation
 # Hardware setting example
 <img src="https://github.com/user-attachments/assets/0a721b6b-1d94-4718-8c71-bc5f6cc7a6dd" width="100%" height="100%" />
 
-<img src="https://github.com/user-attachments/assets/e6f8f12a-5e4e-43fe-8a26-576c1d0e36a5" width="100%" height="100%" />
+<img src="https://github.com/user-attachments/assets/a31c0dd9-d5e8-4412-ac42-275e1f308062" width="100%" height="100%" />
